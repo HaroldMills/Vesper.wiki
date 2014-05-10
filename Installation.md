@@ -12,7 +12,7 @@ To install the NFC Tools:
 
         python <full path of script> <script arguments>
 
-    for example something like:
+    for example:
 
         python C:\Users\Harold\Desktop\NFC\Tools\scripts\old_bird_nfc_wrangler.py -h
 
