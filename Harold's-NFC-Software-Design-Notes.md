@@ -1,5 +1,3 @@
-# Harold's NFC Software Notes
-
 This is an evolving collection of notes on the design of the NFC software.
 
 
