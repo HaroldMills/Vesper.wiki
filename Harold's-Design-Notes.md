@@ -33,16 +33,6 @@ we could store data for more than one bin size to support different
 types of queries.
 
 
-## Partitioning Clips Within an Archive
-
-For scalability, I expect to need to partition clips at some
-level and, at the lowest implementation level at least, not permit
-queries across partitions. The clips could be partitioned by
-location, night, and class, and I suspect that given both how
-data are collected and how they are used the two most natural
-partitions would be first by station and then by night.
-
-
 ## Archive Queries
 
 We would like to support very general queries on archives concerning
