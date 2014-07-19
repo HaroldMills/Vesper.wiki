@@ -4,5 +4,7 @@ Welcome to the NFC wiki!
 
 ### Harold's Design Notes
 
+[Archive Clip Counts](https://github.com/HaroldMills/NFC/wiki/Archive-Clip-Counts)
+
 
 
