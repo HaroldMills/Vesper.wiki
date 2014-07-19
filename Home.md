@@ -14,5 +14,7 @@ A set of evolving notes on the design of the NFC Tools.
 
 - [Design of Archive Classes](https://github.com/HaroldMills/NFC/wiki/Design-of-Archive-Classes)
 
+- [Thoughts on the NFC Wrangler](https://github.com/HaroldMills/NFC/wiki/Thoughts-on-the-NFC-Wrangler)
+
 
 
