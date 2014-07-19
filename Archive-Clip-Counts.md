@@ -1,5 +1,3 @@
-## Archive Clip Counts
-
 Many interesting questions can be answered from clip counts binned
 by station, time, and class. How much space would this require?
 Suppose our temporal bin size is T minutes, that an archive contains
