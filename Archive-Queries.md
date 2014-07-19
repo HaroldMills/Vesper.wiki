@@ -1,5 +1,3 @@
-## Archive Queries
-
 We would like to support very general queries on archives concerning
 clip counts and clips, and there will be archive methods like
 `get_clip_counts` and `get_clips` to support such queries.
