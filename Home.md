@@ -10,5 +10,7 @@ A set of evolving notes on the design of the NFC Tools.
 
 - [Archive Queries](https://github.com/HaroldMills/NFC/wiki/Archive-Queries)
 
+- [Station Class Design](https://github.com/HaroldMills/NFC/wiki/Station-Class-Design)
+
 
 
