@@ -4,6 +4,8 @@ Welcome to the NFC wiki!
 
 ### Harold's Design Notes
 
+A set of evolving notes on the design of the NFC Tools.
+
 [Archive Clip Counts](https://github.com/HaroldMills/NFC/wiki/Archive-Clip-Counts)
 
 
