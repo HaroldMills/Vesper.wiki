@@ -4,7 +4,7 @@ Welcome to the NFC wiki!
 
 ### Harold's Design Notes
 
-A set of evolving, Harold-thinking-aloud notes on the design of the NFC Tools. Included primarily for my own benefit (writing aids thinking), but also for transparency.
+A set of evolving notes on the design of the NFC Tools. Included primarily for my own consumption at this point (writing helps me develop ideas), but also for transparency.
 
 - [Archive Clip Counts](https://github.com/HaroldMills/NFC/wiki/Archive-Clip-Counts)
 - [Archive Queries](https://github.com/HaroldMills/NFC/wiki/Archive-Queries)
