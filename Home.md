@@ -1,6 +1,6 @@
 Welcome to the NFC wiki!
 
-### [How to Install the NFC Tools](https://github.com/HaroldMills/NFC/wiki/Installation)
+### [How to Install the NFC Tools](https://github.com/HaroldMills/NFC/wiki/How-to-Install-the-NFC-Tools)
 
 ### Harold's Design Notes
 
