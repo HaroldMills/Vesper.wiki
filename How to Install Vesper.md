@@ -1,6 +1,6 @@
 To install Vesper:
 
-1. Install the free [Anaconda](https://store.continuum.io/cshop/anaconda/) Python distribution from Continuum Analytics on your computer.
+1. Install the free [Anaconda](https://store.continuum.io/cshop/anaconda/) Python 2.7 distribution from Continuum Analytics on your computer.
 
 2. Download the Vesper zip archive using the *Download ZIP* button on the [main repository page](https://github.com/HaroldMills/Vesper).
 
