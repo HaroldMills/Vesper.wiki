@@ -4,7 +4,7 @@ To install Vesper:
 
 2. Download the Vesper zip file using the *Download ZIP* button on the [main repository page](https://github.com/HaroldMills/Vesper).
 
-3. The zip file contains a single directory called `Vesper-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper` and move it into an existing directory called `NFC` that also contains other NFC-related material.
+3. The zip file contains a single directory called `Vesper-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper` and move it into an existing directory called `NFC` that contains additional NFC-related material.
 
 4. Set your `PYTHONPATH` environment variable to include the `src` subdirectory of your Vesper directory. For example, on my Windows computer my `PYTHONPATH` is `C:\Users\Harold\Desktop\NFC\Vesper\src`, and on my Mac OS X computer it is `/Users/Harold/Desktop/NFC/Vesper/src`.
 
