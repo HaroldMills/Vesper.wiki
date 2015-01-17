@@ -1,8 +1,10 @@
+Welcome to Vesper! If you've found your way here, you're probably interested in installing Vesper and giving it a test drive. We encourage this, and would greatly appreciate any feedback you might offer to help guide further Vesper development. That said, please keep in mind that Vesper is not yet very mature, so installation is not yet as simple as you may be used to, and once you get Vesper running you'll probably notice that many elementary features are missing. Still, we think that Vesper is potentially useful as is, and we're eager for feedback, so we encourage those willing to tolerate a somewhat bumpy ride to give it a try.
+
 To install Vesper:
 
 1. Install the free [Anaconda](https://store.continuum.io/cshop/anaconda/) Python 2.7 distribution from Continuum Analytics on your computer.
 
-2. Download the Vesper zip file using the *Download ZIP* button on the [main repository page](https://github.com/HaroldMills/Vesper).
+2. Download the Vesper zip file using the *Download ZIP* button on the [main Vesper GitHub repository page](https://github.com/HaroldMills/Vesper).
 
 3. The zip file contains a single directory called `Vesper-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper` and move it into an existing directory called `NFC` that contains additional NFC-related material.
 
@@ -10,14 +12,22 @@ To install Vesper:
 
 5. Create a Vesper preferences directory. By default, Vesper expects your preferences to be in a subdirectory of your home directory called `Vesper`. You can specify a different preferences directory, however, by setting the `VESPER_PREFS` environment variable. Copy the contents of the `preferences` subdirectory of the Vesper directory that you installed in step 3 to your preferences directory. The contents include a file called `Preferences.json` that includes various Vesper preference settings. You'll probably want (and need, in the case of the `archives` preference) to edit this file at some point to customize the behavior of Vesper.
 
-6. To run a Vesper script, from a command prompt, batch file, or shell script you can issue a command of the form:
+7. Download the example Vesper archive zip file using the *Download ZIP* button on the [main example Vesper archive page](https://github.com/HaroldMills/Vesper-Example-Archive). Note that the download might take a little while since the zip file size is about 70 MB.
 
-        python <full path of script> <script arguments>
+8. The zip file contains a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper Example Archive` and move it into an existing directory called `NFC` that contains additional NFC-related material.
 
-    for example:
+9. Edit the file `Preferences.json` in the Vesper preferences directory you created in step 5 and set the value of the `Vesper Example Archive` key in the `archives` preference to the path of the example archive you installed in step 8. For example, for my preferences file in Windows my `archives` preference looks like:
 
-        python C:\Users\Harold\Desktop\NFC\Vesper\scripts\vesper_viewer.py -h
+    "archives": {
+        "Vesper Example Archive": "C:\\Users\\Harold\\Desktop\\NFC\\Vesper Example Archive"
+    },
 
-    on Windows.
+To run the Vesper viewer on the example archive, from a command prompt, batch file, or shell script you can issue a command of the form:
 
-    At this point the two most useful Vesper scripts are `vesper_archiver.py` and `vesper_viewer.py`. You can see help for either of these scripts by invoking it with the `-h` option. For test driving the vesper viewer we provide an [example Vesper archive](https://github.com/HaroldMills/Vesper-Example-Archive) in a separate GitHub repository.
+    python <full path of script> <script arguments>
+
+for example:
+
+    python C:\Users\Harold\Desktop\NFC\Vesper\scripts\vesper_viewer.py --archive "Vesper Example Archive"
+
+on Windows.
