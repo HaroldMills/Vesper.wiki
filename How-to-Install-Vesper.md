@@ -2,7 +2,7 @@ To install Vesper:
 
 1. Install the free [Anaconda](https://store.continuum.io/cshop/anaconda/) Python 2.7 distribution from Continuum Analytics on your computer.
 
-2. Download the Vesper zip archive using the *Download ZIP* button on the [main repository page](https://github.com/HaroldMills/Vesper).
+2. Download the Vesper zip file using the *Download ZIP* button on the [main repository page](https://github.com/HaroldMills/Vesper).
 
 3. The zip file contains a single directory called `Vesper-master`. Feel free to move this directory wherever you want and/or rename it. For example, I move it into another, existing directory called `NFC` that contains various NFC-related material, and rename it `Vesper`.
 
