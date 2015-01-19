@@ -12,7 +12,7 @@ To install Vesper:
 
 5. Create a Vesper preferences directory. By default, Vesper expects your preferences to be in a subdirectory of your home directory called `Vesper`. You can specify a different preferences directory, however, by setting the `VESPER_PREFS` environment variable. Copy the contents of the `preferences` subdirectory of the Vesper directory that you installed in step 3 to your preferences directory. The contents include a file called `Preferences.json` that includes various Vesper preference settings. You'll probably want (and need, in the case of the `archives` preference) to edit this file at some point to customize the behavior of Vesper.
 
-7. Download the Vesper example archive zip file using the *Download ZIP* button on the [main Vesper example archive page](https://github.com/HaroldMills/Vesper-Example-Archive). Note that the download might take a little while since the zip file size is about 70 MB.
+7. Download the Vesper example archive zip file using the *Download ZIP* button on the [main Vesper example archive page](https://github.com/HaroldMills/Vesper-Example-Archive). Note that the download may take awhile since the zip file size is about 70 MB.
 
 8. The zip file contains a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper Example Archive` and move it into an existing directory on my desktop called `NFC` that contains additional NFC-related material.
 
@@ -30,7 +30,7 @@ To install Vesper:
 
 To run the Vesper viewer on the example archive, from a command prompt, batch file, or shell script you can issue a command of the form:
 
-    python <full path of script> <script arguments>
+    python <full path of viewer script> <script arguments>
 
 For example, on Windows I run:
 
@@ -39,5 +39,7 @@ For example, on Windows I run:
 and on Mac OS X:
 
     python /Users/Harold/Desktop/NFC/Vesper/scripts/vesper_viewer.py --archive "Vesper Example Archive"
+
+You can see documentation for the Vesper viewer script by invoking it with the -h option.
 
 Happy viewing!
