@@ -21,13 +21,15 @@ To install the Vesper example archive and look at it with the Vesper viewer:
 3. Edit the file `Preferences.json` in your Vesper preferences directory (the one you created in step 5 of the Vesper installation) and set the value of the `Vesper Example Archive` key in the `archives` preference to the path of the example archive you installed in step 2. For example, for my preferences file in Windows my `archives` preference looks like:
 
         "archives": {
-            "Vesper Example Archive": "C:\\Users\\Harold\\Desktop\\NFC\\Vesper Example Archive"
+            "Vesper Example Archive":
+                "C:\\Users\\Harold\\Desktop\\NFC\\Vesper Example Archive"
         },
 
     In my Mac OS X preferences file it looks like:
 
         "archives": {
-            "Vesper Example Archive": "/Users/Harold/Desktop/NFC/Vesper Example Archive"
+            "Vesper Example Archive":
+                "/Users/Harold/Desktop/NFC/Vesper Example Archive"
         },
 
 4. To run the Vesper viewer on the example archive, from a command prompt, batch file, or shell script you can issue a command of the form:
