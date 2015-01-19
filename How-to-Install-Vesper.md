@@ -20,7 +20,7 @@ To install the Vesper example archive and look at it with the Vesper viewer:
 
 2. The zip file contains a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper Example Archive` and move it into an existing directory on my desktop called `NFC` that contains additional NFC-related material.
 
-3. Edit the file `Preferences.json` in your Vesper preferences directory (the one you created in step 5 of the Vesper installation) and set the value of the `Vesper Example Archive` key in the `archives` preference to the path of the example archive you installed in step 2. For example, for my preferences file in Windows my `archives` preference looks like:
+3. Edit the file `Preferences.json` in your Vesper preferences directory (the one you created in step 5 of the Vesper installation) and set the value for the `Vesper Example Archive` key in the `archives` preference to the path of the example archive you installed in step 2. For example, for my preferences file in Windows my `archives` preference looks like:
 
         "archives": {
             "Vesper Example Archive":
