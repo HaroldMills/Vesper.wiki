@@ -36,17 +36,15 @@ To install the Vesper example archive and look at it with the Vesper viewer:
 
         python <full path of viewer script> <script arguments>
 
-    For example, on Windows I run:
+    For example, on Windows I run (all on one line):
 
         python C:\Users\Harold\Desktop\NFC\Vesper\scripts\vesper_viewer.py
             --archive "Vesper Example Archive"
 
-    (all on one line) and on Mac OS X:
+    and on Mac OS X (again, all on one line):
 
         python /Users/Harold/Desktop/NFC/Vesper/scripts/vesper_viewer.py
             --archive "Vesper Example Archive"
-
-    (again, all on one line).
 
     You can see documentation for the Vesper viewer script by invoking it with the `-h` option.
 
