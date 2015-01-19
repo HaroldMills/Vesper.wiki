@@ -1,4 +1,6 @@
-Welcome to Vesper! If you've found your way here, you're probably interested in installing Vesper and giving it a test drive. We encourage this, and would greatly appreciate any feedback you can offer to help guide further Vesper development. That said, please keep in mind that Vesper is not yet very mature, so installation is not yet as simple as it will be eventually, and once you get Vesper running you'll probably notice that many features you might like to see are missing. Still, we think that Vesper is potentially useful as is, and we're eager for your feedback, so we encourage those willing to tolerate a somewhat bumpy ride to give it a try.
+Welcome to Vesper! If you've found your way here, you're probably interested in installing Vesper to try it out. We encourage this, and would greatly appreciate any feedback you can offer to help guide further Vesper development. That said, please keep in mind that Vesper is not yet very mature, so installation is not yet as simple as it will be eventually, and once you get Vesper running you'll probably notice that many features you might like to see are missing. Still, we think that Vesper is potentially useful as is, and we're eager for your feedback, so we encourage those willing to tolerate a possibly bumpy ride to give it a try.
+
+The instructions below are in two parts. The first describes how to install Vesper, and the second describes how to install the Vesper example archive and open it in the Vesper viewer.
 
 To install Vesper:
 
@@ -32,7 +34,7 @@ To install the Vesper example archive and look at it with the Vesper viewer:
                 "/Users/Harold/Desktop/NFC/Vesper Example Archive"
         },
 
-4. To run the Vesper viewer on the example archive, from a command prompt, batch file, or shell script you can issue a command of the form:
+4. To open the example archive in the Vesper viewer, from a command prompt, batch file, or shell script you can issue a command of the form:
 
         python <full path of viewer script> <script arguments>
 
@@ -46,6 +48,6 @@ To install the Vesper example archive and look at it with the Vesper viewer:
         python /Users/Harold/Desktop/NFC/Vesper/scripts/vesper_viewer.py
             --archive "Vesper Example Archive"
 
-    You can see documentation for the Vesper viewer script by invoking it with the `-h` option.
+    You can see documentation for the Vesper viewer script by invoking it with just the `-h` option.
 
 Happy viewing!
