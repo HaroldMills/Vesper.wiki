@@ -12,11 +12,13 @@ To install Vesper:
 
 5. Create a Vesper preferences directory. By default, Vesper expects your preferences to be in a subdirectory of your home directory called `Vesper`. You can specify a different preferences directory, however, by setting the `VESPER_PREFS` environment variable. Copy the contents of the `preferences` subdirectory of the Vesper directory that you installed in step 3 to your preferences directory. The contents include a file called `Preferences.json` that includes various Vesper preference settings. You'll probably want (and need, in the case of the `archives` preference) to edit this file at some point to customize the behavior of Vesper.
 
-7. Download the Vesper example archive zip file using the *Download ZIP* button on the [main Vesper example archive page](https://github.com/HaroldMills/Vesper-Example-Archive). Note that the download may take awhile since the zip file size is about 70 MB.
+To install the Vesper example archive and look at it with the Vesper viewer:
 
-8. The zip file contains a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper Example Archive` and move it into an existing directory on my desktop called `NFC` that contains additional NFC-related material.
+1. Download the Vesper example archive zip file using the *Download ZIP* button on the [main Vesper example archive page](https://github.com/HaroldMills/Vesper-Example-Archive). Note that the download may take awhile since the zip file size is about 70 MB.
 
-9. Edit the file `Preferences.json` in the Vesper preferences directory you created in step 5 and set the value of the `Vesper Example Archive` key in the `archives` preference to the path of the example archive you installed in step 8. For example, for my preferences file in Windows my `archives` preference looks like:
+2. The zip file contains a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper Example Archive` and move it into an existing directory on my desktop called `NFC` that contains additional NFC-related material.
+
+3. Edit the file `Preferences.json` in your Vesper preferences directory (the one you created in step 5 of the Vesper installation) and set the value of the `Vesper Example Archive` key in the `archives` preference to the path of the example archive you installed in step 2. For example, for my preferences file in Windows my `archives` preference looks like:
 
         "archives": {
             "Vesper Example Archive": "C:\\Users\\Harold\\Desktop\\NFC\\Vesper Example Archive"
@@ -28,18 +30,18 @@ To install Vesper:
             "Vesper Example Archive": "/Users/Harold/Desktop/NFC/Vesper Example Archive"
         },
 
-To run the Vesper viewer on the example archive, from a command prompt, batch file, or shell script you can issue a command of the form:
+4. To run the Vesper viewer on the example archive, from a command prompt, batch file, or shell script you can issue a command of the form:
 
-    python <full path of viewer script> <script arguments>
+        python <full path of viewer script> <script arguments>
 
-For example, on Windows I run:
+    For example, on Windows I run:
 
-    python C:\Users\Harold\Desktop\NFC\Vesper\scripts\vesper_viewer.py --archive "Vesper Example Archive"
+        python C:\Users\Harold\Desktop\NFC\Vesper\scripts\vesper_viewer.py --archive "Vesper Example Archive"
 
-and on Mac OS X:
+    and on Mac OS X:
 
-    python /Users/Harold/Desktop/NFC/Vesper/scripts/vesper_viewer.py --archive "Vesper Example Archive"
+        python /Users/Harold/Desktop/NFC/Vesper/scripts/vesper_viewer.py --archive "Vesper Example Archive"
 
-You can see documentation for the Vesper viewer script by invoking it with the `-h` option.
+    You can see documentation for the Vesper viewer script by invoking it with the `-h` option.
 
 Happy viewing!
