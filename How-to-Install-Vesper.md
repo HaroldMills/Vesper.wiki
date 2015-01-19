@@ -40,6 +40,6 @@ and on Mac OS X:
 
     python /Users/Harold/Desktop/NFC/Vesper/scripts/vesper_viewer.py --archive "Vesper Example Archive"
 
-You can see documentation for the Vesper viewer script by invoking it with the -h option.
+You can see documentation for the Vesper viewer script by invoking it with the `-h` option.
 
 Happy viewing!
