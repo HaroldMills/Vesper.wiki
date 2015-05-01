@@ -2,6 +2,8 @@ Welcome to the Vesper wiki!
 
 ### [How to Install Vesper](https://github.com/HaroldMills/NFC/wiki/How-to-Install-Vesper)
 
+### [Using vcl](https://github.com/HaroldMills/NFC/wiki/Using-vcl)
+
 ### Harold's Design Notes
 
 A set of evolving notes on the design of Vesper. Included primarily for my own consumption at this point (writing helps me develop ideas), but also for transparency. Some of the notes may refer to the *NFC Tools*, which is the old name for Vesper, or to the *NFC wrangler*, the old name for the Vesper archiver. 
