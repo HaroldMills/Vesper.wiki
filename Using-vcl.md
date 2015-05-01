@@ -26,7 +26,7 @@ Here the command is `init`, which takes a single positional argument, in this ca
 
 A more complicated command line is:
 
-    vcl.bat detect "Old Bird" --detectors Tseep Thrush --input-mode File --input-path "C:\Sound Files\Station_20150501_200000.wav" --archive "C:\Vesper Archives\Spring 2015"
+    vcl.bat detect "Old Bird" --detectors Tseep Thrush --input-mode File --input-paths "C:\Sound Files\Station_20150501_200000.wav" --archive "C:\Vesper Archives\Spring 2015"
 
 In this example, the command is `detect`, which takes a single positional argument, whose value in this case is `"Old Bird"`. The command line specifies four keyword arguments, whose names are `--detectors`, `--input-mode`, `--input-path`, and `--archive`. Note the use of double quotes to surround argument values that include spaces (as in `"Old Bird"`), as well as the omission of quotes from argument values that do not include spaces (as in `Tseep`. One can include quotes where they are not needed (for example, one could specify `"Tseep"` instead of `Tseep`) if desired. Note also that a keyword argument may accept more than one value. For example, in the above command line the `--detectors` keyword argument has two values, `Tseep` and `Thrush`.
 
