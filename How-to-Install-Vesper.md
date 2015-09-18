@@ -40,7 +40,7 @@ To install the Vesper example archive and look at it with the Vesper viewer:
 
         python -m vesper_viewer <script arguments>
 
-    For example, on either Windows or Mac OS X I might run:
+    For example, on either Windows or Mac OS X I can run:
 
         python -m vesper_viewer --archive "Vesper Example Archive"
 
