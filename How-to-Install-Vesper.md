@@ -24,30 +24,28 @@ To install the Vesper example archive and look at it with the Vesper viewer:
 
         "archives": {
             "Vesper Example Archive":
-                "C:\\Users\\Harold\\Desktop\\NFC\\Vesper Example Archive"
+                "C:\\Users\\Harold\\Desktop\\Vesper Example Archive"
         },
+
+    Note the use of double backslashes to separate directory name components in the preferences file on Windows.
 
     In my Mac OS X preferences file it looks like:
 
         "archives": {
             "Vesper Example Archive":
-                "/Users/Harold/Desktop/NFC/Vesper Example Archive"
+                "/Users/Harold/Desktop/Vesper Example Archive"
         },
 
 4. To open the example archive in the Vesper viewer, from a command prompt, batch file, or shell script you can issue a command of the form:
 
-        python <full path of viewer script> <script arguments>
+        python -m vesper_viewer <script arguments>
 
-    For example, on Windows I run (all on one line):
+    For example, on either Windows or Mac OS X I might run:
 
-        python C:\Users\Harold\Desktop\NFC\Vesper\scripts\vesper_viewer.py
-            --archive "Vesper Example Archive"
+        python -m vesper_viewer --archive "Vesper Example Archive"
 
-    and on Mac OS X (again, all on one line):
+    You can see documentation for the Vesper viewer script by invoking it with just the `-h` option:
 
-        python /Users/Harold/Desktop/NFC/Vesper/scripts/vesper_viewer.py
-            --archive "Vesper Example Archive"
-
-    You can see documentation for the Vesper viewer script by invoking it with just the `-h` option.
+        python -m vesper_viewer -h
 
 Happy viewing!
