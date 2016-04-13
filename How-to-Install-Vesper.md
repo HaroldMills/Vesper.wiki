@@ -4,15 +4,17 @@ The instructions below are in two parts. The first describes how to install Vesp
 
 To install Vesper:
 
-1. Install the free [Anaconda](https://store.continuum.io/cshop/anaconda/) Python 2.7 distribution from Continuum Analytics on your computer.
+1. Install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution on your computer. Anaconda and Miniconda are both free, and are both offered by Continuum Analytics, a software company that specializes in scientific applications of the Python programming language. Anaconda includes many third-party Python packages, some of which Vesper uses but many of which it doesn't, while Miniconda includes only a minimal set of Python packages.
 
-2. Download the Vesper zip file using the *Download ZIP* button on the [main Vesper repository page](https://github.com/HaroldMills/Vesper).
+2. Open a Windows command prompt or a Unix shell and type the command:
 
-3. The zip file contains a single directory called `Vesper-master`. In the remainder of these instructions this directory will be referred to as the *Vesper directory*. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper` and place it on my desktop.
+        conda install -c astropy -c haroldmills vesper
 
-4. Set your `PYTHONPATH` environment variable to include the `src` and `scripts` subdirectories of your Vesper directory. For example, on my Windows computer my `PYTHONPATH` is `C:\Users\Harold\Desktop\Vesper\src;C:\Users\Harold\Desktop\Vesper\scripts`, and on my Mac OS X computer it is `/Users/Harold/Desktop/Vesper/src:/Users/Harold/Desktop/Vesper/scripts`.
+    This will install the `vesper` package into your Anaconda or Miniconda Python and any packages it needs that you don't already have.
 
-5. Create a *Vesper home directory*. This is the directory where Vesper preferences, presets, and log files will be located, and it is distinct from the Vesper directory described of step 3. It should be a directory for which you have write permission. By default, Vesper expects its home directory to be a subdirectory of your user home directory called `Vesper`. For example, on my Windows computer my default Vesper home directory is `C:\Users\Harold\Vesper` and on my Mac OS X computer it is `/Users/Harold/Vesper`. You can specify a different Vesper home directory, however, by setting the `VESPER_HOME` environment variable. Copy the contents of the `preferences` subdirectory of the Vesper directory that you installed in step 3 to your Vesper home directory. The contents include a file called `Preferences.json` that includes various Vesper preference settings. You'll probably want (and need, in the case of the `archives` preference) to edit this file at some point to customize the behavior of Vesper.
+3. Create a *Vesper home directory*. This is a directory where Vesper stores preferences, presets, and log files. By default, Vesper expects its home directory to be a subdirectory of your user home directory called `Vesper`. For example, on my Windows computer my default Vesper home directory is `C:\Users\Harold\Vesper` and on my Mac OS X computer it is `/Users/Harold/Vesper`. You can specify a different Vesper home directory, however, by setting the `VESPER_HOME` environment variable. The only requirement for the directory is that you have write permission for it.
+
+Your Vesper home directory should contain a preferences file called `Preferences.yaml` and a presets directory called `Presets`. A simple way to create these is to copy the contents of the [Vesper home directory template](zzz) into your Vesper home directory. You can then edit the supplied preferences and preset files if you wish to customize the behavior of Vesper.
 
 To install the Vesper example archive and look at it with the Vesper viewer:
 
@@ -20,32 +22,20 @@ To install the Vesper example archive and look at it with the Vesper viewer:
 
 2. The zip file contains a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper Example Archive` and move it into an existing directory on my desktop called `NFC` that contains additional NFC-related material.
 
-3. Edit the file `Preferences.json` in your Vesper home directory (the one you created in step 5 of the Vesper installation) and set the value for the `Vesper Example Archive` key in the `archives` preference to the path of the example archive you installed in step 2. For example, for my preferences file in Windows my `archives` preference looks like:
+3. To open the example archive in the Vesper viewer, from a command prompt, batch file, or shell script issue a command of the form:
 
-        "archives": {
-            "Vesper Example Archive":
-                "C:\\Users\\Harold\\Desktop\\Vesper Example Archive"
-        },
+        vesper_viewer --archive <path to example archive>
 
-    Note the use of double backslashes to separate directory name components in the preferences file on Windows.
+    For example, on Windows I might run:
 
-    In my Mac OS X preferences file it looks like:
+        vesper_viewer --archive "C:\Users\Harold\Desktop\NFC\Vesper Example Archive"
 
-        "archives": {
-            "Vesper Example Archive":
-                "/Users/Harold/Desktop/Vesper Example Archive"
-        },
+    and on Mac OS X I might run:
 
-4. To open the example archive in the Vesper viewer, from a command prompt, batch file, or shell script you can issue a command of the form:
-
-        python -m vesper_viewer <script arguments>
-
-    For example, on either Windows or Mac OS X I can run:
-
-        python -m vesper_viewer --archive "Vesper Example Archive"
+        vesper_viewer --archive "/Users/Harold/Desktop/NFC/Vesper Example Archive"
 
     You can see documentation for the Vesper viewer script by invoking it with just the `-h` option:
 
-        python -m vesper_viewer -h
+        vesper_viewer -h
 
 Happy viewing!
