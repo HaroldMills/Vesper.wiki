@@ -1,8 +1,8 @@
 ## Contents
 * [Background](#background)
-* [To Install Vesper](#to-install-vesper)
-* [To Update Vesper](#to-update-vesper)
-* [To Install the Vesper Example Archive](#to-install-the-vesper-example-archive)
+* [Installing Vesper](#installing-vesper)
+* [Updating Vesper](#updating-vesper)
+* [Installing the Vesper Example Archive](#installing-the-vesper-example-archive)
 
 ## Background
 
@@ -14,7 +14,9 @@ Anaconda and Miniconda both include a command line program called [Conda](http:/
 
 **Note for advanced users:** You can also use Conda to manage multiple Python *environments* within an Anaconda or Miniconda installation, where each environment contains its own Python interpreter and set of Python packages. Different environments can contain different interpreter versions and/or different sets of Python packages. Environments are useful for many purposes, including running Python packages that require different interpreter versions and isolating a set of packages used for one purpose (monitoring nocturnal bird migration, say) from another set of packages used for a different purpose (doing some unrelated GIS work, say). The instructions provided on this page assume that Vesper is installed in the so-called *root* Anaconda or Miniconda environment. If you would prefer to install Vesper into its own, non-root environment, see the [conda documentation](http://conda.pydata.org/docs/index.html), especially the [Managing environments](http://conda.pydata.org/docs/using/envs.html) section, and modify the instructions below accordingly.
 
-## To Install Vesper
+## Installing Vesper
+
+To install Vesper:
 
 1. Download either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution (see the [Background](#background) section for why) and install it on your computer.
 
@@ -28,7 +30,7 @@ Anaconda and Miniconda both include a command line program called [Conda](http:/
 
     Your Vesper home directory should contain a preferences file called `Preferences.yaml` and a presets directory called `Presets`. A simple way to create these is to copy the contents of the [Vesper home directory template](zzz) into your Vesper home directory. You can then edit the template preferences and preset files if you wish to customize the behavior of Vesper. Note that the template and preset files are all [YAML](https://en.wikipedia.org/wiki/YAML) files, so their contents must conform to certain syntactic rules. The template should suffice as is for viewing the Vesper Example Archive.
 
-## To Update Vesper
+## Updating Vesper
 
 To update Vesper to a new version, open a Windows command prompt or a Unix shell and type the command:
 
@@ -36,26 +38,26 @@ To update Vesper to a new version, open a Windows command prompt or a Unix shell
 
 Conda will display a list of packages that it proposes to update and/or install in your Anaconda or Miniconda distribution, including the `vesper` package and perhaps others on which Vesper depends. Press the `Return` key to accept.
 
-## To Install the Vesper Example Archive
+## Installing the Vesper Example Archive
+
+To install the Vesper example archive:
 
 1. Download the Vesper example archive zip file using the *Download ZIP* button on the [main Vesper example archive page](https://github.com/HaroldMills/Vesper-Example-Archive). Note that the download may take awhile since the zip file size is about 70 MB.
 
-2. The zip file contains a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, I rename it `Vesper Example Archive` and move it into an existing directory on my desktop called `NFC` that contains additional NFC-related material.
+2. Unzip the zip file. This should create a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, you might rename it to `Vesper Example Archive`.
 
-3. To open the example archive in the Vesper viewer, from a command prompt, batch file, or shell script issue a command of the form:
+To open the example archive in the Vesper viewer, from a command prompt, batch file, or shell script issue a command of the form:
 
-        vesper_viewer --archive <path to example archive>
+    vesper_viewer --archive <path to example archive>
 
-    For example, on Windows I might run:
+For example, on Windows one might run something like:
 
-        vesper_viewer --archive "C:\Users\Harold\Desktop\NFC\Vesper Example Archive"
+    vesper_viewer --archive "C:\Users\Harold\Desktop\NFC\Vesper Example Archive"
 
-    or on Mac OS X I might run:
+or on Unix:
 
-        vesper_viewer --archive "/Users/Harold/Desktop/NFC/Vesper Example Archive"
+    vesper_viewer --archive "/Users/Harold/Desktop/NFC/Vesper Example Archive"
 
-    You can see documentation for the Vesper viewer by invoking it with just the `-h` option:
+You can see documentation for the Vesper viewer by invoking it with just the `-h` option:
 
-        vesper_viewer -h
-
-    Happy viewing!
+    vesper_viewer -h
