@@ -43,7 +43,7 @@ Conda will display a list of packages that it proposes to update and/or install 
 
 To install the Vesper example archive:
 
-1. Download the Vesper example archive zip file using the *Download ZIP* button on the [main Vesper example archive page](https://github.com/HaroldMills/Vesper-Example-Archive). Note that the download may take awhile since the zip file size is about 70 MB.
+1. [Download the Vesper example archive zip file](https://github.com/HaroldMills/Vesper-Example-Archive/archive/master.zip). Note that the download may take awhile since the zip file size is about 70 MB.
 
 2. Unzip the zip file. This will create a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, you might rename it to `Vesper Example Archive`.
 
