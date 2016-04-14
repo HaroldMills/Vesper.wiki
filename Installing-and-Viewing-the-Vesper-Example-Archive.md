@@ -8,7 +8,7 @@ To open the example archive in the Vesper viewer, from a command prompt, batch f
 
     vesper_viewer --archive <path to example archive>
 
-For example, on Windows one might run something like:
+For example, on Windows one might run:
 
     vesper_viewer --archive "C:\Users\Mia\Desktop\NFC\Vesper Example Archive"
 
