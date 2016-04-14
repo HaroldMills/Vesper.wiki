@@ -4,7 +4,7 @@ To install the Vesper example archive, just [download](https://github.com/Harold
 
 ## Viewing the Vesper example archive
 
-To open the example archive in the Vesper viewer, from a command prompt, batch file, or shell script issue a command of the form:
+To open the example archive in the Vesper viewer, from a command prompt (on Windows) or terminal (on Unix) issue a command of the form:
 
     vesper_viewer --archive <path to example archive>
 
