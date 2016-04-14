@@ -10,11 +10,11 @@ To open the example archive in the Vesper viewer, from a command prompt, batch f
 
 For example, on Windows one might run something like:
 
-    vesper_viewer --archive "C:\Users\Maria\Desktop\NFC\Vesper Example Archive"
+    vesper_viewer --archive "C:\Users\Mia\Desktop\NFC\Vesper Example Archive"
 
 or on Unix:
 
-    vesper_viewer --archive "/Users/Maria/Desktop/NFC/Vesper Example Archive"
+    vesper_viewer --archive "/Users/Mia/Desktop/NFC/Vesper Example Archive"
 
 You can see documentation for the Vesper viewer by invoking it with just the `-h` option:
 
