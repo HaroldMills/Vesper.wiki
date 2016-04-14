@@ -32,7 +32,7 @@ To install Vesper:
 
     Unzipping the downloaded example home directory creates a single directory called `Vesper`. To install this directory, just move it to wherever you have decided you want your Vesper home directory to be.
 
-    Your Vesper home directory must contain a preferences file called `Preferences.yaml` and a presets directory called `Presets`. The example home directory includes examples of both of these that suffice for viewing the Vesper example archive. You can edit the examples to customize the behavior of Vesper.
+    Your Vesper home directory must contain a preferences file called `Preferences.yaml` and a presets directory called `Presets`. The example home directory includes examples of both of these that suffice for viewing the [Vesper example archive](https://github.com/HaroldMills/Vesper/wiki/Installing-and-Viewing-the-Vesper-Example-Archive). You can edit the examples to customize the behavior of Vesper.
 
 ## Updating Vesper
 
