@@ -30,7 +30,7 @@ To install Vesper:
 
     By default, the Vesper home directory is a subdirectory of your user home directory called `Vesper`. For example, if your user name is `Mia`, your default Vesper home directory is `C:\Users\Mia\Vesper` (on Windows) or `/Users/Mia/Vesper` (on Unix). You can tell Vesper to use a different home directory, however, by setting the `VESPER_HOME` environment variable to the path of that directory. The only requirement for the directory is that you have write permission for it.
 
-    Unzipping the downloaded example home directory creates a single directory called `Vesper`. To install this directory, just move it to wherever you decide you want your Vesper home directory to be.
+    Unzipping the downloaded example home directory creates a single directory called `Vesper`. To install this directory, just move it to wherever you have decided you want your Vesper home directory to be.
 
     Your Vesper home directory must contain a preferences file called `Preferences.yaml` and a presets directory called `Presets`. The example home directory includes examples of both of these that suffice for viewing the Vesper example archive. You can edit the examples to customize the behavior of Vesper.
 
