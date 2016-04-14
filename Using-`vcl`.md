@@ -2,6 +2,9 @@
 
 1. [Introduction](#introduction)
 2. [`vcl` Command Line Syntax](#vcl-command-line-syntax)
+3. [`vcl` Command Line Examples](#vcl-command-line-examples)
+4. [Getting Help](#getting-help)
+5. [Specifying an Archive](#specifying-an-archive)
 
 ## Introduction
 
