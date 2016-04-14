@@ -8,7 +8,7 @@
 
 ## Introduction
 
-Vesper includes a program called `vcl` that can be invoked from a command prompt (on Windows) or terminal (on Unix). You can use `vcl` to perform a variety of operations on Vesper archives. For example, you can use `vcl` to:
+Vesper includes a program called `vcl` that is invoked from a command prompt (on Windows) or terminal (on Unix). You can use `vcl` to perform a variety of operations on Vesper archives. For example, you can use `vcl` to:
 
 1. Create an archive.
 2. Run one or more detectors on one or more recordings, archiving the resulting clips.
@@ -36,7 +36,7 @@ An example of a relatively simple command line is:
 
     vcl create --archive-data archive_data.yaml
 
-Here the Vesper command is `create`. The `create` command takes no positional arguments, but one optional argument is supplied whose name is `archive-data` and whose value is `archive_data.yaml`.
+Here the command is `create`. The `create` command takes no positional arguments, but one optional argument is supplied whose name is `archive-data` and whose value is `archive_data.yaml`.
 
 A more complicated command line is:
 
@@ -46,7 +46,7 @@ In this example, the command is `detect`. The `detect` command takes a single po
 
 ## Getting Help
 
-To see help for the Vesper command line script, invoke it with no arguments:
+To get help for `vcl`, invoke it with no arguments:
 
     vcl
 
@@ -54,7 +54,7 @@ or with the `help` command:
 
     vcl help
 
-Note that you can get help for a specific command by including the command after `help`. For example:
+You can get more detailed help for a specific command by including the command after `help`. For example:
 
     vcl help detect
 
@@ -64,4 +64,4 @@ or even:
 
 ## Specifying an Archive
 
-All `vcl` commands that operate on a single archive support an optional `--archive` keyword argument that specifies the path of the archive directory. If the argument is not provided, it is assumed that the archive directory is the current working directory of the command prompt or shell in which the command was issued. So if you will perform a series of operations on an archive, it may be simplest to `cd` to the archive directory in your command prompt or terminal and then issue commands from there.
+All commands that operate on a single archive support an optional `--archive` keyword argument that specifies the path of the archive directory. If the argument is not provided, it is assumed that the archive directory is the current working directory of the command prompt or shell in which the command was issued. So if you will perform a series of operations on an archive, it may be simplest to `cd` to the archive directory in your command prompt or terminal and then issue commands from there.
