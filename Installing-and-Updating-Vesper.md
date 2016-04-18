@@ -38,6 +38,6 @@ To install Vesper:
 
 To update Vesper to a new version, open a command prompt (on Windows) or terminal (on Unix) and type the command:
 
-    conda update vesper
+    conda update -c astropy -c haroldmills vesper
 
 Conda will display a list of packages that it proposes to update and/or install in your Anaconda or Miniconda distribution, including the `vesper` package and perhaps others on which Vesper depends. Press the `Return` key to accept.
