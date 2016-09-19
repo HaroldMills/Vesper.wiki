@@ -2,8 +2,6 @@
 * [Background](#background)
 * [Installing Vesper 0.1.3](#installing-vesper-0.1.3)
 * [Installing Vesper 0.2](#installing-vesper-0.2)
-* [Running the Vesper 0.2 Server](#running-the-vesper-0.2-server)
-* [Running the Vesper 0.2 Client](#running-the-vesper-0.2-client)
 * [Updating Vesper 0.2](#updating-vesper-0.2)
 
 ## Background
@@ -44,45 +42,6 @@ To install Vesper 0.2, open a command prompt (on Windows) or terminal (on Unix) 
     conda create -n vesper-0.2 -c haroldmills vesper=0.2
 
 This command creates a new Conda environment called `vesper-0.2` that contains the most recent version (0.2.x, where x is an integer) of Vesper 0.2. After you issue the command, Conda will display a list of packages that it proposes to install in the `vesper-0.2` environment, including the `vesper` package and others on which Vesper depends. Press the `Return` key to accept.
-
-## Running the Vesper 0.2 Server
-
-The above instructions install Vesper 0.2. in its own Anaconda or Miniconda *environment*, a self-contained installation of Python, Vesper, and various other Python packages on which Vesper depends. Once you've installed Vesper 0.2, in order to run the Vesper server you should:
-
-1. Activate the `vesper-0.2` environment by issuing the command:
-
-        activate vesper-0.2
-
-    at a Windows command prompt, or:
-
-        source activate vesper-0.2
-
-    in a Unix terminal.
-
-2. Change the current directory of your Windows command prompt or Unix terminal to that of a Vesper archive. For example, on Windows you would run a command like:
-
-        cd "C:\Users\Mia\Vesper Archive"
-
-    or on Unix:
-
-        cd "/Users/Mia/Vesper Archive"
-
-3. Run the Vesper server with the command:
-
-        vesper_admin runserver
-
-
-## Running the Vesper 0.2 Client
-
-To run the Vesper client, start a web browser (as of this writing, Google Chrome is the only browser with which the Vesper client has been tested) and point it to the URL:
-
-            http://localhost:8000/vesper
-
-This should display a calendar view of the archive being served by the Vesper server.
-
-The Vesper server uses the Django web application framework. Django provides an administrative interface to the database of a Vesper archive that is useful for some tasks. The administrative interface is at the URL:
-
-            http://localhost:8000/admin
 
 ## Updating Vesper 0.2
 
