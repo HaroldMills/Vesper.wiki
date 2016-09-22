@@ -1,8 +1,8 @@
 ## Contents
 * [Background](#background)
-* [Installing Vesper 0.1.3](#installing-vesper-0.1.3)
-* [Installing Vesper 0.2](#installing-vesper-0.2)
-* [Updating Vesper 0.2](#updating-vesper-0.2)
+* [Installing Vesper 0.1.3](#installing-vesper-013)
+* [Installing Vesper 0.2](#installing-vesper-02)
+* [Updating Vesper 0.2](#updating-vesper-02)
 
 ## Background
 
@@ -45,9 +45,17 @@ This command creates a new Conda environment called `vesper-0.2` that contains t
 
 ## Updating Vesper 0.2
 
-To update Vesper 0.2 to the most recent version, open a command prompt (on Windows) or terminal (on Unix) and:
+To update Vesper 0.2 to the most recent version, first make sure you are in the appropriate Conda environment. For example, if you installed Vesper 0.2 in an environment called `vesper-0.2`, you can change to that environment if needed by issuing the command:
 
-type the command:
+    activate vesper-0.2
+
+at a Windows command prompt, or the command:
+
+    source activate vesper-0.2
+
+at a Unix terminal.
+
+Once you are in the appropriate Conda environment, you can update Vesper with the command:
 
     conda update -c haroldmills vesper=0.2
 
