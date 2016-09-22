@@ -4,7 +4,7 @@ To install the Vesper 0.1.3 example archive, just [download](https://github.com/
 
 ## Viewing the Vesper example archive
 
-To open the example archive in the Vesper viewer, from a command prompt (on Windows) or terminal (on Unix) issue a command of the form:
+To open the example archive in the Vesper viewer, from a Windows command prompt or Unix terminal issue a command of the form:
 
     vesper_viewer --archive <path to example archive>
 
