@@ -6,14 +6,54 @@
 
 ## Background
 
-The instructions on this page assume that you will use Vesper in conjunction with either the [Anaconda](https://docs.continuum.io/anaconda) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution. Note that Vesper requires Python 3: it cannot run on Python 2 interpreters. We recommend Anaconda and Miniconda mainly due to their superior package management functionality, which makes it relatively easy to install and maintain both Vesper and its dependencies. Anaconda and Miniconda also offer excellent environment management functionality, about which you can read more in the [Note for Advanced Users](#note-for-advanced-users) below.
+The instructions on this page assume that you will use Vesper in conjunction with either the [Anaconda](https://docs.continuum.io/anaconda) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution. Note that Vesper requires Python 3: it cannot run on Python 2 interpreters. We recommend Anaconda and Miniconda mainly due to their superior package management functionality, which makes it relatively easy to install and maintain both Vesper and its dependencies. Anaconda and Miniconda also offer excellent environment management functionality, about which you can read more in the [Conda Environments](#conda-environments) section below.
 
 Anaconda and Miniconda are both free and open source, and are offered by [Continuum Analytics](https://www.continuum.io), a software company that specializes in scientific applications of the Python programming language. Anaconda includes many third-party Python packages, some of which Vesper uses but many of which it doesn't. Miniconda is much smaller than Anaconda, including only a minimal set of Python packages.
 
 Anaconda and Miniconda both include a command line program called [Conda](http://conda.pydata.org/docs/index.html). You can use Conda to install, update, and remove Vesper and other Python packages from your Anaconda or Miniconda installation.
 
-#### Note for Advanced Users
-You can also use Conda to manage multiple Python *environments* within an Anaconda or Miniconda installation, where each environment contains its own Python interpreter and set of Python packages. Different environments can contain different interpreter versions and/or different sets of Python packages. Environments are useful for many purposes, including running Python packages that require different interpreter versions and isolating a set of packages used for one purpose (monitoring nocturnal bird migration, say) from another set of packages used for a different purpose (doing some unrelated GIS work, say). The instructions provided on this page assume that Vesper is installed in the so-called *root* Anaconda or Miniconda environment. If you would prefer to install Vesper into its own, non-root environment, see the [conda documentation](http://conda.pydata.org/docs/index.html), especially the [Managing environments](http://conda.pydata.org/docs/using/envs.html) section, and modify the instructions below accordingly.
+#### Conda Environments
+You can use Conda to manage multiple Python *environments* within an Anaconda or Miniconda installation, where each environment contains its own Python interpreter and set of Python packages. For Vesper installations, this can be useful if you would like to be able to run multiple versions of Vesper alongside each other or if you would like to keep Vesper and its dependent Python packages separate from other sets of Python packages that you need to install.
+
+If you only want to run a single version of Vesper and you don't need to isolate it and its dependencies from other sets of Python packages, you do not need Conda environments. Or, more precisely, you can just use the single, default *root* Conda environment that is created with any Anaconda or Miniconda installation, and ignore both the rest of this section and any references to Conda environments in the rest of the Vesper documentation.
+
+Conda environments are fully documented in the [Managing environments](http://conda.pydata.org/docs/using/envs.html) section of the [Conda documentation](http://conda.pydata.org/docs/index.html). We will describe only a few of the more common commands for managing Conda environments here.
+
+Conda environments are managed using the `conda` command line program from either a Windows command prompt or a Unix terminal. The commands you type are the same on both platforms, except for the commands for activating and deactivating environments, as noted below.
+
+To create a new, minimal Python 3 Conda environment, issue a command like:
+
+    conda create -n <env> python=3
+
+where <env> is the name of the new environment, for example `vesper-0.2`. Conda will present you with a list of the Python packages it proposes installing and ask for confirmation before proceeding.
+
+To remove an environment named <env>:
+
+    conda remove -n <env> --all
+
+To see a list of the environments you have installed:
+
+    conda env list
+
+To activate the environment named <env> in a particular Windows command prompt or Unix terminal, issue the command:
+
+    activate <env>
+
+on Windows or:
+
+    source activate <env>
+
+on Unix. This makes the specified environment the active environment in this command prompt or terminal. The name of the environment will appear at the beginning of each command prompt in the window.
+
+If a non-root environment has been activated in a particular Windows command prompt or Unix terminal, you can deactivate it with the command:
+
+    deactivate
+
+on Windows or:
+
+    source deactivate
+
+on Unix. This will make the root environment the active environment in this command prompt or terminal.
 
 ## Installing Vesper 0.1.3
 
@@ -21,13 +61,17 @@ To install Vesper 0.1.3:
 
 1. Download and install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution.
 
-2. Open a command prompt (on Windows) or terminal (on Unix) and type the command:
+2. Open a command prompt (on Windows) or terminal (on Unix).
+
+3. If you want to put Vesper 0.1.3 in its own Conda environment, create the environment and activate it as described in [Conda environments](#conda-environments). Otherwise skip this step.
+
+4. Issue the command:
 
         conda install -c haroldmills pyqt=4 vesper=0.1.3
 
-    Conda will display a list of packages that it proposes to install into your Anaconda or Miniconda distribution, including the `vesper` package and any third-party packages that Vesper needs but you don't already have. Press the `Return` key to accept.
+    Conda will display a list of packages that it proposes to install into your Anaconda or Miniconda distribution, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
 
-3. [Download](https://raw.github.com/HaroldMills/Vesper/master/home/Vesper.zip), unzip, and install the example *Vesper home directory*. The Vesper home directory is where Vesper preference, preset, and log files are stored.
+5. [Download](https://raw.github.com/HaroldMills/Vesper/master/home/Vesper.zip), unzip, and install the example *Vesper home directory*. The Vesper home directory is where Vesper preference, preset, and log files are stored.
 
     By default, the Vesper home directory is a subdirectory of your user home directory called `Vesper`. For example, if your user name is `Mia`, your default Vesper home directory is `C:\Users\Mia\Vesper` (on Windows) or `/Users/Mia/Vesper` (on Unix). You can tell Vesper to use a different home directory, however, by setting the `VESPER_HOME` environment variable to the path of that directory. The only requirement for the directory is that you have write permission for it.
 
@@ -37,26 +81,26 @@ To install Vesper 0.1.3:
 
 ## Installing Vesper 0.2
 
-To install Vesper 0.2, open a command prompt (on Windows) or terminal (on Unix) and type the command:
+1. Download and install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution.
 
-    conda create -n vesper-0.2 -c haroldmills vesper=0.2
+2. Open a command prompt (on Windows) or terminal (on Unix).
 
-This command creates a new Conda environment called `vesper-0.2` that contains the most recent version (0.2.x, where x is an integer) of Vesper 0.2. After you issue the command, Conda will display a list of packages that it proposes to install in the `vesper-0.2` environment, including the `vesper` package and others on which Vesper depends. Press the `Return` key to accept.
+3. If you want to put Vesper 0.2 in its own Conda environment, create the environment and activate it as described in [Conda environments](#conda-environments). Otherwise skip this step.
+
+4. Issue the command:
+
+    conda install -c haroldmills vesper=0.2
+
+Conda will display a list of packages that it proposes to install, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
 
 ## Updating Vesper 0.2
 
-To update Vesper 0.2 to the most recent version, first make sure you are in the appropriate Conda environment. For example, if you installed Vesper 0.2 in an environment called `vesper-0.2`, you can change to that environment if needed by issuing the command:
+1. Open a command prompt (on Windows) or terminal (on Unix).
 
-    activate vesper-0.2
+2. If you're using multiple Conda environments, make sure the one containing the Vesper installation you want to update is active (see the [Conda environments](#conda-environments) section for details). Otherwise skip this step.
 
-at a Windows command prompt, or the command:
-
-    source activate vesper-0.2
-
-at a Unix terminal.
-
-Once you are in the appropriate Conda environment, you can update Vesper with the command:
+3. Issue the command:
 
     conda update -c haroldmills vesper=0.2
 
-Conda will display a list of packages that it proposes to update and/or install in your Anaconda or Miniconda distribution, including the `vesper` package and perhaps others on which Vesper depends. Press the `Return` key to accept.
+Conda will display a list of packages that it proposes to update and/or install in your Anaconda or Miniconda distribution, including the `vesper` package and perhaps other packages on which Vesper depends. Press the `Return` key to accept.
