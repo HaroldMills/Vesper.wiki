@@ -35,7 +35,7 @@ To create a new, empty Vesper archive:
 
         vesper_admin createsuperuser
 
-    The command will prompt you for the superuser's name, email address, and password (twice). The superuser's name should be `Vesper`, and you can leave the email address empty.
+    The command will prompt you for the superuser's name, email address, and password (twice). The superuser's name should be `Harold` (sorry, that requirement will change soon), and you can leave the email address empty.
 
 ## Running the Vesper Server
 
