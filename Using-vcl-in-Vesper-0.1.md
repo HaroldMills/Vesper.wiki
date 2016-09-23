@@ -8,7 +8,9 @@
 
 ## Introduction
 
-Vesper includes a program called `vcl` that is invoked from a command prompt (on Windows) or terminal (on Unix). You can use `vcl` to perform a variety of operations on Vesper archives. For example, you can use `vcl` to:
+Vesper 0.1 includes a program called `vcl` that is invoked from a Windows command prompt or Unix terminal. In Vesper 0.2 and above the functionality of `vcl` is incorporated into the Vesper client.
+
+You can use `vcl` to perform a variety of operations on Vesper archives. For example, you can use `vcl` to:
 
 1. Create an archive.
 2. Run one or more detectors on one or more recordings, archiving the resulting clips.
