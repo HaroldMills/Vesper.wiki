@@ -1,68 +1,68 @@
 ## Contents
-* [Conda Environments](#conda-environments)
-* [Initializing a New Archive](#initializing-a-new-archive)
-* [Running the Vesper 0.2 Server](#running-the-vesper-0.2-server)
-* [Running the Vesper 0.2 Client](#running-the-vesper-0.2-client)
+* [Introduction](#introduction)
+* [Creating a New Archive](#creating-a-new-archive)
+* [Running the Vesper Server](#running-the-vesper-server)
+* [Running the Vesper Client](#running-the-vesper-client)
+* [Stopping the Vesper Server](#stopping-the-vesper-server)
 
-## Conda Environments
+## Introduction
 
-Vesper 0.2 is typically installed in its own Conda *environment*, a self-contained installation of Python, Vesper, and various other Python packages on which Vesper depends. The environment is named `vesper-0.2`. In order to use Vesper 0.2, for example to start the Vesper 0.2 server, you must first *activate* the `vesper-0.2` environment. To do this, you can issue the command:
+Vesper 0.2 is a web application, so it comprises two parts, the *server* and the *client*. The server stores and processes audio data and metadata while the client runs in a web browser to provide the user interface. The server and client can run on the same computer for personal or small group use, or the server can run on a separate computer and serve multiple clients for larger deployments.
 
-    activate vesper-0.2
+The instructions on this page are for small test deployments where the server and client run on the same computer. They assume that if you have installed Vesper 0.2 in its own Conda environment, you have activated that environment. If you are unfamiliar with Conda environments or need a refresher, see the [Conda Environments](https://github.com/HaroldMills/Vesper/wiki/Installing-and-Updating-Vesper#conda-environments) section of the Vesper installation instructions.
 
-at a Windows command prompt, or:
+## Creating a New Archive
 
-    source activate vesper-0.2
+To create a new, empty Vesper archive:
 
-in a Unix terminal.
+1. Create a new directory to hold the archive.
 
-If later you wish to *deactivate* the `vesper-0.2` environment to return to the *root* Conda environment, you can issue the command:
+2. Change the current directory of a Windows command prompt or Unix terminal to the new archive directory. For example, you can run a command like:
 
-    deactivate vesper-0.2
+        cd "C:\Users\Mia\My New Vesper Archive"
 
-at a Windows command prompt, or:
+    on Windows or:
 
-    source deactivate vesper-0.2
+        cd "/Users/Mia/My New Vesper Archive"
 
-in a Unix terminal.
+    on Unix.
 
-## Initializing a New Archive
-
-1. Create database.
+3. Create the archive database by running the command:
 
         vesper_admin migrate
 
-2. Add superuser to archive.
+4. Add a superuser to the archive by running the command:
 
         vesper_admin createsuperuser
 
-## Running the Vesper 0.2 Server
+    The command will prompt you for the superuser's name, email address, and password (twice). The superuser's name should be `Vesper`, and you can leave the email address empty.
 
-The above instructions install Vesper 0.2 in its own Anaconda or Miniconda *environment*, a self-contained installation of Python, Vesper, and various other Python packages on which Vesper depends. Once you've installed Vesper 0.2, in order to run the Vesper server you should:
+## Running the Vesper Server
 
-1. Activate the `vesper-0.2` environment as described [above](#conda-environments).
+To run the Vesper server:
 
-2. Change the current directory of your Windows command prompt or Unix terminal to that of a Vesper archive. For example, on Windows you would run a command like:
+1. Change the current directory of a Windows command prompt or Unix terminal to the new archive directory.
 
-        cd "C:\Users\Mia\Vesper Archive"
-
-    or on Unix:
-
-        cd "/Users/Mia/Vesper Archive"
-
-3. Run the Vesper server with the command:
+2. Start the server with the command:
 
         vesper_admin runserver
 
+    The server should print several messages and then pause, at which point it is ready to serve a client.
 
-## Running the Vesper 0.2 Client
+## Running the Vesper Client
 
-To run the Vesper client, start a web browser (as of this writing, Google Chrome is the only browser with which the Vesper client has been tested) and point it to the URL:
+To run the Vesper client, open the Google Chrome web browser and point it to the URL:
 
-            http://localhost:8000/vesper
+    http://localhost:8000/vesper
 
 This should display a calendar view of the archive being served by the Vesper server.
 
-The Vesper server uses the Django web application framework. Django provides an administrative interface to a Vesper archive that is useful for some tasks. The administrative interface is at the URL:
+The Vesper server uses the Django web application framework. Django provides an administrative interface to the database of a Vesper archive that is useful for some tasks. The administrative interface is at the URL:
 
-            http://localhost:8000/admin
+    http://localhost:8000/admin
+
+At this point Vesper has been tested only with the Google Chrome browser. Support for other browsers will be added later.
+
+## Stopping the Vesper Server
+
+To stop the Vesper server, type `Ctrl+C` in the Windows command prompt or Unix terminal from which you started it.
