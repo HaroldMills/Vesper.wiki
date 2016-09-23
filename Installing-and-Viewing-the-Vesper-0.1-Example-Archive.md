@@ -1,6 +1,6 @@
 ## Installing the Vesper example archive
 
-To install the Vesper 0.1.3 example archive, just [download](https://github.com/HaroldMills/Vesper-Example-Archive/archive/master.zip) and unzip it. Note that the download may take awhile since the zip file size is about 70 MB. Unzipping the downloaded file creates a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, you might rename it to `Vesper Example Archive`.
+To install the Vesper 0.1 example archive, just [download](https://github.com/HaroldMills/Vesper-Example-Archive/archive/master.zip) and unzip it. Note that the download may take awhile since the zip file size is about 70 MB. Unzipping the downloaded file creates a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, you might rename it to `Vesper Example Archive`.
 
 ## Viewing the Vesper example archive
 
