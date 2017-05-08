@@ -56,6 +56,22 @@ on Windows or:
 
 on Unix. This will make the root environment the active environment.
 
+## Installing Vesper 0.3
+
+To install Vesper 0.3:
+
+1. If you don't have it already, download and install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution.
+
+2. Open a Windows command prompt or Unix terminal.
+
+3. If you want to put Vesper 0.3 in its own Conda environment, create the environment and activate it as described in the [Conda environments](#conda-environments) section above. Otherwise skip this step.
+
+4. Issue the command:
+
+        conda install -c haroldmills vesper=0.3
+
+    Conda will display a list of packages that it proposes to install, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
+
 ## Installing Vesper 0.2
 
 To install Vesper 0.2:
