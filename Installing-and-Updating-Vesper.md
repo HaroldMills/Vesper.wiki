@@ -68,7 +68,7 @@ To install Vesper 0.3:
 
 4. Issue the command:
 
-        conda install -c haroldmills vesper=0.3
+        conda install -c haroldmills -c defaults -c conda-forge vesper=0.3
 
     Conda will display a list of packages that it proposes to install, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
 
