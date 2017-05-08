@@ -1,8 +1,9 @@
 ## Contents
 * [Background](#background)
-* [Installing Vesper 0.1](#installing-vesper-01)
+* [Installing Vesper 0.3](#installing-vesper-03)
 * [Installing Vesper 0.2](#installing-vesper-02)
 * [Updating Vesper 0.2](#updating-vesper-02)
+* [Installing Vesper 0.1](#installing-vesper-01)
 
 ## Background
 
@@ -55,30 +56,6 @@ on Windows or:
 
 on Unix. This will make the root environment the active environment.
 
-## Installing Vesper 0.1
-
-To install Vesper 0.1:
-
-1. If you don't have it already, download and install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution.
-
-2. Open a Windows command prompt or Unix terminal.
-
-3. If you want to put Vesper 0.1 in its own Conda environment, create the environment and activate it as described in the [Conda environments](#conda-environments) section above. Otherwise skip this step.
-
-4. Issue the command:
-
-        conda install -c haroldmills pyqt=4 vesper=0.1
-
-    Conda will display a list of packages that it proposes to install into your Anaconda or Miniconda distribution, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
-
-5. [Download](https://raw.github.com/HaroldMills/Vesper/master/home/Vesper.zip), unzip, and install the example *Vesper home directory*. The Vesper home directory is where Vesper preference, preset, and log files are stored.
-
-    By default, the Vesper home directory is a subdirectory of your user home directory called `Vesper`. For example, if your user name is `Mia`, your default Vesper home directory is `C:\Users\Mia\Vesper` (on Windows) or `/Users/Mia/Vesper` (on Unix). You can tell Vesper to use a different home directory, however, by setting the `VESPER_HOME` environment variable to the path of that directory. The only requirement for the directory is that you have write permission for it.
-
-    Unzipping the downloaded example home directory creates a single directory called `Vesper`. To install this directory, just move it to wherever you have decided you want your Vesper home directory to be.
-
-    Your Vesper home directory must contain a preferences file called `Preferences.yaml` and a presets directory called `Presets`. The example home directory includes examples of both of these that suffice for viewing the [Vesper example archive](https://github.com/HaroldMills/Vesper/wiki/Installing-and-Viewing-the-Vesper-Example-Archive). You can edit the examples to customize the behavior of Vesper.
-
 ## Installing Vesper 0.2
 
 To install Vesper 0.2:
@@ -108,3 +85,27 @@ To update an existing Vesper 0.2 installation:
         conda update -c haroldmills vesper=0.2
 
     Conda will display a list of packages that it proposes to update and/or install in your Anaconda or Miniconda distribution, including the `vesper` package and perhaps other packages on which Vesper depends. Press the `Return` key to accept.
+
+## Installing Vesper 0.1
+
+To install Vesper 0.1:
+
+1. If you don't have it already, download and install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution.
+
+2. Open a Windows command prompt or Unix terminal.
+
+3. If you want to put Vesper 0.1 in its own Conda environment, create the environment and activate it as described in the [Conda environments](#conda-environments) section above. Otherwise skip this step.
+
+4. Issue the command:
+
+        conda install -c haroldmills pyqt=4 vesper=0.1
+
+    Conda will display a list of packages that it proposes to install into your Anaconda or Miniconda distribution, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
+
+5. [Download](https://raw.github.com/HaroldMills/Vesper/master/home/Vesper.zip), unzip, and install the example *Vesper home directory*. The Vesper home directory is where Vesper preference, preset, and log files are stored.
+
+    By default, the Vesper home directory is a subdirectory of your user home directory called `Vesper`. For example, if your user name is `Mia`, your default Vesper home directory is `C:\Users\Mia\Vesper` (on Windows) or `/Users/Mia/Vesper` (on Unix). You can tell Vesper to use a different home directory, however, by setting the `VESPER_HOME` environment variable to the path of that directory. The only requirement for the directory is that you have write permission for it.
+
+    Unzipping the downloaded example home directory creates a single directory called `Vesper`. To install this directory, just move it to wherever you have decided you want your Vesper home directory to be.
+
+    Your Vesper home directory must contain a preferences file called `Preferences.yaml` and a presets directory called `Presets`. The example home directory includes examples of both of these that suffice for viewing the [Vesper example archive](https://github.com/HaroldMills/Vesper/wiki/Installing-and-Viewing-the-Vesper-Example-Archive). You can edit the examples to customize the behavior of Vesper.
