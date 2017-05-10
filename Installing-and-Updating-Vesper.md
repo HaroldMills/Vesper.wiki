@@ -1,10 +1,8 @@
 ## Contents
 * [Background](#background)
-* [Installing Vesper 0.3](#installing-vesper-03)
-* [Updating Vesper 0.3](#updating-vesper-03)
-* [Installing Vesper 0.2](#installing-vesper-02)
-* [Updating Vesper 0.2](#updating-vesper-02)
-* [Installing Vesper 0.1](#installing-vesper-01)
+* [Installing Vesper](#installing-vesper)
+* [Updating Vesper](#updating-vesper)
+* [Installing Vesper 0.1 (deprecated)](#installing-vesper-01-deprecated)
 
 ## Background
 
@@ -57,25 +55,25 @@ on Windows or:
 
 on Unix. This will make the root environment the active environment.
 
-## Installing Vesper 0.3
+## Installing Vesper
 
-To install Vesper 0.3:
+To install Vesper:
 
 1. If you don't have it already, download and install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution.
 
 2. Open a Windows command prompt or Unix terminal.
 
-3. If you want to put Vesper 0.3 in its own Conda environment, create the environment and activate it as described in the [Conda environments](#conda-environments) section above. Otherwise skip this step.
+3. If you want to put Vesper in its own Conda environment, create the environment and activate it as described in the [Conda environments](#conda-environments) section above. Otherwise skip this step.
 
 4. Issue the command:
 
-        conda install -c haroldmills -c defaults -c conda-forge vesper=0.3
+        conda install -c haroldmills -c defaults -c conda-forge vesper
 
     Conda will display a list of packages that it proposes to install, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
 
-## Updating Vesper 0.3
+## Updating Vesper
 
-To update an existing Vesper 0.3 installation:
+To update an existing Vesper installation:
 
 1. Open a command prompt (on Windows) or terminal (on Unix).
 
@@ -83,41 +81,13 @@ To update an existing Vesper 0.3 installation:
 
 3. Issue the command:
 
-        conda update -c haroldmills -c defaults -c conda-forge vesper=0.3
+        conda update -c haroldmills -c defaults -c conda-forge vesper
 
     Conda will display a list of packages that it proposes to update and/or install in your Anaconda or Miniconda distribution, including the `vesper` package and perhaps other packages on which Vesper depends. Press the `Return` key to accept.
 
-## Installing Vesper 0.2
+## Installing Vesper 0.1 (deprecated)
 
-To install Vesper 0.2:
-
-1. If you don't have it already, download and install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution.
-
-2. Open a Windows command prompt or Unix terminal.
-
-3. If you want to put Vesper 0.2 in its own Conda environment, create the environment and activate it as described in the [Conda environments](#conda-environments) section above. Otherwise skip this step.
-
-4. Issue the command:
-
-        conda install -c haroldmills vesper=0.2
-
-    Conda will display a list of packages that it proposes to install, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
-
-## Updating Vesper 0.2
-
-To update an existing Vesper 0.2 installation:
-
-1. Open a command prompt (on Windows) or terminal (on Unix).
-
-2. If you're using multiple Conda environments, make sure the one containing the Vesper installation you want to update is active (see the [Conda environments](#conda-environments) section above for details). Otherwise skip this step.
-
-3. Issue the command:
-
-        conda update -c haroldmills vesper=0.2
-
-    Conda will display a list of packages that it proposes to update and/or install in your Anaconda or Miniconda distribution, including the `vesper` package and perhaps other packages on which Vesper depends. Press the `Return` key to accept.
-
-## Installing Vesper 0.1
+Vesper 0.1 was a desktop application that has been superseded by the Vesper web application, and the web application is recommended for all new projects. This section is included for those Vesper 0.1 users who have not yet migrated to the web application.
 
 To install Vesper 0.1:
 
