@@ -2,9 +2,7 @@ Welcome to the Vesper wiki!
 
 ### [Installing and Updating Vesper](https://github.com/HaroldMills/NFC/wiki/Installing-and-Updating-Vesper)
 
-### [Using Vesper 0.3](https://github.com/HaroldMills/NFC/wiki/Using-Vesper-0.3)
-
-### [Using Vesper 0.2](https://github.com/HaroldMills/NFC/wiki/Using-Vesper-0.2)
+### [Using Vesper](https://github.com/HaroldMills/NFC/wiki/Using-Vesper)
 
 ### [Installing and Viewing the Vesper 0.1 Example Archive](https://github.com/HaroldMills/NFC/wiki/Installing-and-Viewing-the-Vesper-0.1-Example-Archive)
 
