@@ -4,6 +4,6 @@ Welcome to the Vesper wiki!
 
 ### [Using Vesper](https://github.com/HaroldMills/NFC/wiki/Using-Vesper)
 
-### [Installing and Viewing the Vesper 0.1 Example Archive (deprecated)](https://github.com/HaroldMills/NFC/wiki/Installing-and-Viewing-the-Vesper-0.1-Example-Archive-deprecated)
+### [Installing and Viewing the Vesper 0.1 Example Archive (deprecated)](https://github.com/HaroldMills/NFC/wiki/Installing-and-Viewing-the-Vesper-0.1-Example-Archive-(deprecated))
 
-### [Using `vcl` in Vesper 0.1 (deprecated)](https://github.com/HaroldMills/NFC/wiki/Using-vcl-in-Vesper-0.1-deprecated)
+### [Using `vcl` in Vesper 0.1 (deprecated)](https://github.com/HaroldMills/NFC/wiki/Using-vcl-in-Vesper-0.1-(deprecated))
