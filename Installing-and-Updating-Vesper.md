@@ -1,6 +1,7 @@
 ## Contents
 * [Background](#background)
 * [Installing Vesper 0.3](#installing-vesper-03)
+* [Updating Vesper 0.3](#updating-vesper-03)
 * [Installing Vesper 0.2](#installing-vesper-02)
 * [Updating Vesper 0.2](#updating-vesper-02)
 * [Installing Vesper 0.1](#installing-vesper-01)
@@ -71,6 +72,20 @@ To install Vesper 0.3:
         conda install -c haroldmills -c defaults -c conda-forge vesper=0.3
 
     Conda will display a list of packages that it proposes to install, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
+
+## Updating Vesper 0.3
+
+To update an existing Vesper 0.3 installation:
+
+1. Open a command prompt (on Windows) or terminal (on Unix).
+
+2. If you're using multiple Conda environments, make sure the one containing the Vesper installation you want to update is active (see the [Conda environments](#conda-environments) section above for details). Otherwise skip this step.
+
+3. Issue the command:
+
+        conda update -c haroldmills -c defaults -c conda-forge vesper=0.3
+
+    Conda will display a list of packages that it proposes to update and/or install in your Anaconda or Miniconda distribution, including the `vesper` package and perhaps other packages on which Vesper depends. Press the `Return` key to accept.
 
 ## Installing Vesper 0.2
 
