@@ -1,22 +1,11 @@
 ## Installing the Vesper example archive
 
-To install the Vesper example archive, just [download](https://github.com/HaroldMills/Vesper-Example-Archive/archive/v0.3.0.zip) and unzip it. Note that the download may take awhile since the zip file size is about 70 MB. Unzipping the downloaded file creates a single directory called `Vesper-Example-Archive-master`. Feel free to move this directory wherever you want and/or rename it. For example, you might rename it to `Vesper Example Archive`.
+To install the Vesper example archive, just [download](https://github.com/HaroldMills/Vesper-Example-Archive/archive/v0.3.0.zip) and unzip it. Note that the download may take awhile since the zip file size is about 70 MB. Unzipping the downloaded file creates a single directory called `Vesper-Example-Archive-0.3.0`. Feel free to move this directory wherever you want and/or rename it.
 
 ## Viewing the Vesper example archive
 
-To open the example archive in the Vesper viewer, from a Windows command prompt or Unix terminal issue a command of the form:
+To view the Vesper example archive:
 
-    vesper_viewer --archive <path to example archive>
+1. [Run the Vesper server](https://github.com/HaroldMills/Vesper/wiki/Using-Vesper#running-the-vesper-server) from within the example archive directory to serve the archive.
 
-For example, on Windows one might run:
-
-    vesper_viewer --archive "C:\Users\Mia\Desktop\NFC\Vesper Example Archive"
-
-or on Unix:
-
-    vesper_viewer --archive "/Users/Mia/Desktop/NFC/Vesper Example Archive"
-
-You can see documentation for the Vesper viewer by invoking it with just the `-h` option:
-
-    vesper_viewer -h
-
+2. [Run the Vesper client](https://github.com/HaroldMills/Vesper/wiki/Using-Vesper#running-the-vesper-client) in the Chrome web browser to view the archive.
