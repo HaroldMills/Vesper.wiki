@@ -17,7 +17,9 @@ To create a new, empty Vesper archive:
 
 1. Create a new directory to hold the archive.
 
-2. Change the current directory of a Windows command prompt or Unix terminal to the new archive directory. For example, you can run a command like:
+2. Populate the new archive directory with a presets directory and a preferences file. A good way to do this is to copy the presets directory and preferences file from an existing archive, such as the [Vesper Example Archive](https://github.com/HaroldMills/Vesper/wiki/Installing-and-Viewing-the-Vesper-Example-Archive).
+
+3. Change the current directory of a Windows command prompt or Unix terminal to the new archive directory. For example, you can run a command like:
 
         cd "C:\Users\Mia\My New Vesper Archive"
 
@@ -27,7 +29,7 @@ To create a new, empty Vesper archive:
 
     on Unix.
 
-3. If you're using multiple Conda environments, make sure the one containing the version of Vesper you want to use is activated. For example, if the environment is named "vesper" you can activate it with:
+4. If you're using multiple Conda environments, make sure the one containing the version of Vesper you want to use is activated. For example, if the environment is named "vesper" you can activate it with:
 
         activate vesper
 
@@ -39,13 +41,13 @@ To create a new, empty Vesper archive:
 
     You can read more about Conda environments [here](https://github.com/HaroldMills/Vesper/wiki/Installing-and-Updating-Vesper#background). If you are not using multiple Conda environments, you can skip this step.
 
-4. Create the archive database by running the command:
+5. Create the archive database by running the command:
 
         vesper_admin migrate
 
     This should create the file `Archive Database.sqlite` in the archive directory.
 
-5. Add a superuser to the archive by running the command:
+6. Add a superuser to the archive by running the command:
 
         vesper_admin createsuperuser
 
