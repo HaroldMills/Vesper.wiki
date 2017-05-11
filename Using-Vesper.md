@@ -27,7 +27,7 @@ To create a new, empty Vesper archive:
 
     on Unix.
 
-2. If you're using multiple Conda environments, make sure the one containing the version of Vesper you want to use is activated. For example, if the environment is named "vesper" you can activate it with:
+3. If you're using multiple Conda environments, make sure the one containing the version of Vesper you want to use is activated. For example, if the environment is named "vesper" you can activate it with:
 
         activate vesper
 
@@ -39,13 +39,13 @@ To create a new, empty Vesper archive:
 
     You can read more about Conda environments [here](https://github.com/HaroldMills/Vesper/wiki/Installing-and-Updating-Vesper#background). If you are not using multiple Conda environments, you can skip this step.
 
-3. Create the archive database by running the command:
+4. Create the archive database by running the command:
 
         vesper_admin migrate
 
     This should create the file `Archive Database.sqlite` in the archive directory.
 
-4. Add a superuser to the archive by running the command:
+5. Add a superuser to the archive by running the command:
 
         vesper_admin createsuperuser
 
@@ -59,7 +59,19 @@ To run the Vesper server:
 
 1. Change the current directory of a Windows command prompt or Unix terminal to the new archive directory.
 
-2. Start the server with the command:
+2. If you're using multiple Conda environments, make sure the one containing the version of Vesper you want to use is activated. For example, if the environment is named "vesper" you can activate it with:
+
+        activate vesper
+
+    on Windows or:
+
+        source activate vesper
+
+    on Unix.
+
+    You can read more about Conda environments [here](https://github.com/HaroldMills/Vesper/wiki/Installing-and-Updating-Vesper#background). If you are not using multiple Conda environments, you can skip this step.
+
+3. Start the server with the command:
 
         vesper_admin runserver
 
