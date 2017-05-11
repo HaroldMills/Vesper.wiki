@@ -87,7 +87,7 @@ To run the Vesper server:
 
     Note that you may need to configure your firewall to allow incoming traffic on whatever port you select.
 
-    The above commands run the Vesper server using the Django test server, which is not recommended for production use. An upcoming version of Vesper will be packaged as a Docker image that runs the Vesper server on an industrial-strength web server.
+    The above commands run the Vesper server using the Django test server, which the Django documentation stresses is not intended for production use. An upcoming version of Vesper will be packaged as a Docker image that runs the Vesper server on an industrial-strength web server.
 
 ## Running the Vesper Client
 
@@ -105,4 +105,4 @@ At this point Vesper has been tested only with the Google Chrome browser. Suppor
 
 ## Stopping the Vesper Server
 
-To stop the Vesper server, type `Ctrl+C` in the Windows command prompt or Unix terminal from which you started it.
+To stop the Vesper server, type `Ctrl+C` in the Windows command prompt or Unix terminal from which you started it. This should interrupt the server and return you to the command prompt.
