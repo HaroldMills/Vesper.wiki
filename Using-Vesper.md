@@ -91,15 +91,15 @@ To run the Vesper server:
 
 ## Running the Vesper Client
 
-To run the Vesper client, open the Google Chrome web browser and point it to the URL:
+Assuming that you have started a Vesper server for an archive, you can run the Vesper client in the Google Chrome web browser to view the archive, import data into it, and process the data. Assuming that the server is at port 8000 (see the [previous section](https://github.com/HaroldMills/Vesper/wiki/Using-Vesper#running-the-vesper-server)), to run the Vesper client, open the Google Chrome web browser and point it to the URL:
 
     http://localhost:8000/
 
 This should display a calendar view of the archive being served by the Vesper server.
 
-The Vesper server uses the Django web application framework. Django provides an administrative interface to the database of a Vesper archive that is useful for some tasks. The administrative interface is at the URL:
+In the special case that the server is at port 80 (the default for web servers), you can use the simpler URL:
 
-    http://localhost:8000/admin
+    http://localhost/
 
 At this point Vesper has been tested only with the Google Chrome browser. Support for other browsers will be added later.
 
