@@ -67,7 +67,7 @@ To install Vesper:
 
 4. Issue the command:
 
-        conda install -c haroldmills vesper
+        conda install -c conda-forge -c haroldmills vesper
 
     Conda will display a list of packages that it proposes to install, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
 
@@ -81,7 +81,7 @@ To update an existing Vesper installation:
 
 3. Issue the command:
 
-        conda update -c haroldmills vesper
+        conda update -c conda-forge -c haroldmills vesper
 
     Conda will display a list of packages that it proposes to update and/or install in your Anaconda or Miniconda distribution, including the `vesper` package and perhaps other packages on which Vesper depends. Press the `Return` key to accept.
 
