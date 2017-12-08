@@ -21,7 +21,7 @@ To create a new, empty Vesper archive:
 
     Once you have initialized the presets and preferences, you may want to edit them for the new archive. Preset and preference files use the [YAML](http://www.yaml.org/start.html) format, which can be edited with any text editor.
 
-3. Change the current directory of a Windows command prompt or Unix terminal to the new archive directory. For example, you can run a command like:
+3. Change the current directory of a Windows `Anaconda Prompt` or Unix terminal to the new archive directory. For example, you can run a command like:
 
         cd "C:\Users\Mia\My New Vesper Archive"
 
@@ -61,7 +61,7 @@ To create a new, empty Vesper archive:
 
 To run the Vesper server:
 
-1. Change the current directory of a Windows command prompt or Unix terminal to the new archive directory.
+1. Change the current directory of a Windows `Anaconda Prompt` or Unix terminal to the new archive directory.
 
 2. If you're using multiple Conda environments, make sure the one containing the version of Vesper you want to use is activated. For example, if the environment is named "vesper" you can activate it with:
 
@@ -109,4 +109,4 @@ At this point Vesper has been tested only with the Google Chrome browser. Suppor
 
 ## Stopping the Vesper Server
 
-To stop the Vesper server, type `Ctrl+C` in the Windows command prompt or Unix terminal from which you started it. This should interrupt the server and return you to the command prompt.
+To stop the Vesper server, type `Ctrl+C` in the Windows `Anaconda Prompt` or Unix terminal from which you started it. This should interrupt the server and return you to the command prompt.
