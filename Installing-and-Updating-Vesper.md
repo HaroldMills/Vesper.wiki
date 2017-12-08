@@ -19,7 +19,7 @@ If you only want to run a single version of Vesper and you don't need to isolate
 
 Conda environments are fully documented in the [Managing environments](http://conda.pydata.org/docs/using/envs.html) section of the [Conda documentation](http://conda.pydata.org/docs/index.html). We will describe only a few of the more common commands for managing Conda environments here.
 
-Conda environments are managed mainly using the `conda` command line program, which you can run from either a Windows command prompt or a Unix terminal. The `conda` commands you type are the same on both platforms. There are two additional commands you type to activate and deactivate environments. These differ by platform as noted below.
+Conda environments are managed mainly using the `conda` command line program, which you can run from either the Windows `Anaconda Prompt` or a Unix terminal. The Windows `Anaconda Prompt` program comes with Anaconda and Miniconda, and is similar to the regular `Command Prompt` program, except that it is customized for use with Anaconda and Miniconda (for example, it uses a different value for the PATH environment variable to make sure that the `conda` program can be found). The `conda` commands you type are the same on both platforms. There are two additional commands you type to activate and deactivate environments. These differ by platform as noted below.
 
 To create a new, minimal Python 3 Conda environment, issue the command:
 
@@ -35,7 +35,7 @@ To see a list of your environments:
 
     conda env list
 
-To activate the environment named `<env>` in the current Windows command prompt or Unix terminal, issue the command:
+To activate the environment named `<env>` in the current Windows `Anaconda Prompt` or Unix terminal, issue the command:
 
     activate <env>
 
@@ -45,7 +45,7 @@ on Windows or:
 
 on Unix. The name of the environment will subsequently appear at the beginning of each command prompt in the window.
 
-If a non-root environment has been activated in the current Windows command prompt or Unix terminal, you can deactivate it with the command:
+If a non-root environment has been activated in the current Windows `Anaconda Prompt` or Unix terminal, you can deactivate it with the command:
 
     deactivate
 
@@ -61,7 +61,7 @@ To install Vesper:
 
 1. If you don't have it already, download and install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution.
 
-2. Open a Windows command prompt or Unix terminal.
+2. Open a Windows `Anaconda Prompt` or Unix terminal.
 
 3. If you want to put Vesper in its own Conda environment, create the environment and activate it as described in the [Conda environments](#conda-environments) section above. Otherwise skip this step.
 
@@ -75,7 +75,7 @@ To install Vesper:
 
 To update an existing Vesper installation:
 
-1. Open a command prompt (on Windows) or terminal (on Unix).
+1. Open a Windows `Anaconda Prompt` or Unix terminal.
 
 2. If you're using multiple Conda environments, make sure the one containing the Vesper installation you want to update is active (see the [Conda environments](#conda-environments) section above for details). Otherwise skip this step.
 
@@ -93,7 +93,7 @@ To install Vesper 0.1:
 
 1. If you don't have it already, download and install either the [Anaconda](https://www.continuum.io/downloads) or the [Miniconda](http://conda.pydata.org/miniconda.html) Python 3 distribution.
 
-2. Open a Windows command prompt or Unix terminal.
+2. Open a Windows `Anaconda Prompt` or Unix terminal.
 
 3. If you want to put Vesper 0.1 in its own Conda environment, create the environment and activate it as described in the [Conda environments](#conda-environments) section above. Otherwise skip this step.
 
