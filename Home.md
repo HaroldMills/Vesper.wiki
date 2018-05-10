@@ -4,6 +4,8 @@ Welcome to the Vesper wiki!
 
 ### [The Vesper Data Model](https://github.com/HaroldMills/NFC/wiki/The-Vesper-Data-Model)
 
+### [Vesper Archives](https://github.com/HaroldMills/NFC/wiki/Vesper-Archives)
+
 ### [Using Vesper](https://github.com/HaroldMills/NFC/wiki/Using-Vesper)
 
 ### [Installing and Viewing the Vesper Example Archive](https://github.com/HaroldMills/NFC/wiki/Installing-and-Viewing-the-Vesper-Example-Archive)
