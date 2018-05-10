@@ -1,4 +1,4 @@
-# Vesper Archives: Directory Structure
+# Vesper Archive Directory Structure
 
 ## Introduction
 A Vesper archive is stored in an *archive directory*. The archive directory has a particular structure, with particular files and subdirectories. This page describes the contents and layout of an archive directory.
