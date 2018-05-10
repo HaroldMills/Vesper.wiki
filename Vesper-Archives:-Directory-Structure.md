@@ -1,4 +1,4 @@
-# Vesper Archives
+# Vesper Archives: Directory Structure
 
 ## Introduction
 ## Archive Database
