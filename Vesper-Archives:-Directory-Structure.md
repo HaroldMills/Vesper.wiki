@@ -21,6 +21,7 @@ The `Clips` subdirectory of the archive directory contains the audio data of the
 The `Preferences.yaml` file of the archive directory contains settings pertaining to the Vesper user interface, for example default preset names and default form field values.
 
 ## Presets Directory
-A `preset` is a collection of related settings. For example, a `clip album settings` preset contains settings that configure the appearance of a clip album, while a `clip album commands` preset contains key bindings that map key sequences to clip album commands, say for navigating through the pages of a clip album or classifying its clips.
+A `preset` is a collection of related settings. Vesper supports a number of different types of presets. For example, a `clip album settings` preset contains settings that configure the appearance of a clip album, while a `clip album commands` preset contains key bindings that map key sequences to clip album commands, say for navigating through the pages of a clip album or classifying its clips.
 
-The `Presets` subdirectory of the archive directory contains
+The `Presets` subdirectory of the archive directory contains subdirectories for various preset types, with each of those subdirectories containing presets of its type. For example, the `Clip Album Settings` subdirectory contains `clip album settings` presets, while the `Clip Album Commands` subdirectory contains `clip album commands` presets. Each preset is stored in a YAML file in the appropriate directory.
+
