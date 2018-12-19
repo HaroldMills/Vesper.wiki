@@ -67,7 +67,7 @@ To install Vesper:
 
 4. Issue the command:
 
-        conda install -c defaults -c conda-forge -c haroldmills vesper
+        conda install -c defaults -c conda-forge -c haroldmills sqlite=3.25 tensorflow=1.12 vesper
 
     Conda will display a list of packages that it proposes to install, including the `vesper` package and other packages on which Vesper depends. Press the `Return` key to accept.
 
