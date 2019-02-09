@@ -18,7 +18,7 @@ _Note: This page is a work in progress!_
 
         127.0.0.1:8000
 
-You should see an error page (sorry, I will make this friendlier soon).
+    You should see an error page (sorry, I will make this friendlier soon).
 
 * Create an archive data YAML file describing your stations, devices, etc.
 
