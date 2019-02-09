@@ -26,7 +26,11 @@ _Note: This page is a work in progress!_
 
 * Visit `127.0.0.1:8000` in your browser. Vesper should now know about your stations, though it won't know about any recordings for them.
 
-* Put your recordings in a directory called `Recordings` within the archive directory.
+* Put your recordings in a directory called `Recordings` within the archive directory. Currently, the recordings must be .wav files. Their names must also be in a format that allows Vesper to extract certain information. An example of such a file name is:
+
+        Station 01_2015-09-23_23.31.02_Z.wav
+
+    where `Station 01` is the name of the station at which the recording was made (this should be the same as the name of the station in your archive) and the rest of the file name provides the UTC start time of the recording.
 
 * Select `Import->Recordings` from the Vesper navbar and press the `Import` button.
 
