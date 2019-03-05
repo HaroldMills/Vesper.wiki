@@ -8,7 +8,7 @@ We strongly recommend installing each new version of Vesper into its own Conda e
 
 To install the most recent version of Vesper in a new Conda environment:
 
-1. If you don't have one of them already, download and install either the [Miniconda](http://conda.pydata.org/miniconda.html) or the [Anaconda](https://www.continuum.io/downloads) Python 3 distribution.
+1. If you don't have one of them already, download and install either the [Miniconda](http://conda.pydata.org/miniconda.html) or the [Anaconda](https://www.anaconda.com/distribution/) Python 3 distribution.
 
 2. Open a Windows `Anaconda Prompt` or Unix terminal.
 
@@ -36,11 +36,11 @@ To install the most recent version of Vesper in a new Conda environment:
 
 
 ## Background
-The instructions on this page assume that you will use Vesper in conjunction with either the [Miniconda](http://conda.pydata.org/miniconda.html) or the [Anaconda](https://docs.continuum.io/anaconda) Python 3 distribution. Note that Vesper requires Python 3: it cannot run on Python 2 interpreters. We recommend Miniconda and Anaconda mainly due to their superior package management functionality, which makes it relatively easy to install and maintain both Vesper and its dependencies. Miniconda and Anaconda also offer excellent environment management functionality, about which you can read more in the [Conda Environments](#conda-environments) section below.
+The instructions on this page assume that you will use Vesper in conjunction with either the [Miniconda](http://conda.pydata.org/miniconda.html) or the [Anaconda](https://www.anaconda.com/distribution/) Python 3 distribution. Note that Vesper requires Python 3: it cannot run on Python 2 interpreters. We recommend Miniconda and Anaconda mainly due to their superior package management functionality, which makes it relatively easy to install and maintain both Vesper and its dependencies. Miniconda and Anaconda also offer excellent environment management functionality, about which you can read more in the [Conda Environments](#conda-environments) section below.
 
 Miniconda and Anaconda are both free and open source, and are offered by [Continuum Analytics](https://www.continuum.io), a software company that specializes in scientific applications of the Python programming language. Anaconda includes many packages, some of which Vesper uses but most of which it doesn't. Miniconda is much smaller than Anaconda, including only a minimal set of packages. Either Miniconda or Anaconda is fine for Vesper use.
 
-#### Conda Environments
+### Conda Environments
 Miniconda and Anaconda both include a command line program called [Conda](http://conda.pydata.org/docs/index.html). You can use Conda to manage multiple Python *environments* within your Miniconda or Anaconda installation, where each environment contains a set of software *packages*. For example, we strongly recommend installing each version of Vesper that you use in its own Conda environment. Such an environment will include a Vesper package and several tens of other packages on which Vesper depends, including, for example, packages for TensorFlow, NumPy, and Python itself. Installing each version of Vesper in its own environment keeps the packages for those different versions from interfering with each other, and with other packages that you might want to install in other, non-Vesper environments.
 
 Every Miniconda or Anaconda installation includes a default `base` environment that is created automatically on installation. We do *not* recommend installing Vesper in the `base` environment, but rather in its own environment, as discussed above.
