@@ -24,7 +24,7 @@ To install the most recent version of Vesper in a new Conda environment:
 
 5. Install TensorFlow and Keras packages into the new environment with:
 
-        pip install tensorflow==1.12 keras
+        pip install tensorflow~=1.0 keras
 
     Here we recommend using `pip` rather than `conda` for the installation since the installed TensorFlow package performs better on many computers than the one you get with `conda`.
 
