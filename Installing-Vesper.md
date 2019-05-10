@@ -14,7 +14,7 @@ To install the most recent version of Vesper in a new Conda environment:
 
 3. Create a new Conda environment for Vesper and install various Vesper dependencies in it by issuing the command:
 
-        conda create -n vesper-0.4.7 -c defaults -c conda-forge django h5py jsonschema librosa pandas pyephem python=3.6 pyyaml resampy scikit-learn sqlite=3.25
+        conda create -n vesper-0.4.7 -c defaults -c conda-forge django=2.1 h5py jsonschema librosa pandas pyephem python=3.6 pyyaml resampy scikit-learn sqlite=3.25
 
     Conda will display a list of packages that it proposes to install, including those listed in the command and others on which they depend. Press the `Return` key to accept.
 
@@ -24,7 +24,7 @@ To install the most recent version of Vesper in a new Conda environment:
 
 5. Install TensorFlow and Keras packages into the new environment with:
 
-        pip install tensorflow~=1.0 keras
+        pip install tensorflow==1.12 keras
 
     Here we recommend using `pip` rather than `conda` for the installation since the installed TensorFlow package performs better on many computers than the one you get with `conda`.
 
