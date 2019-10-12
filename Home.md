@@ -2,7 +2,7 @@ Welcome to the Vesper wiki!
 
 ### [Installing Vesper](https://github.com/HaroldMills/NFC/wiki/Installing-Vesper)
 
-### [Vesper Data Model](https://github.com/HaroldMills/NFC/wiki/Vesper-Data-Model)
+### [Vesper Concepts](https://github.com/HaroldMills/NFC/wiki/Vesper-Concepts)
 
 ### [Vesper Archive Directory Structure](https://github.com/HaroldMills/NFC/wiki/Vesper-Archive-Directory-Structure)
 
