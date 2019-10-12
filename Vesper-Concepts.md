@@ -36,33 +36,4 @@ A Vesper archive keeps track of a set of stations and a set of devices, and it k
 
 A Vesper *processor* is software that performs some operation on either a recording or a clip. Vesper currently supports two types of processor. A *detector* scans through a recording for certain kinds of acoustic events, and creates a clip for each event it finds. For example, Vesper offers several detectors that attempt to find nocturnal flight calls in recordings. An *annotator* inspects a clip and optionally edits its annotations, creating new ones and/or modifying existing ones. For example, a *classifier* is an annotator that attempts to classify a clip, for example according to whether or not it contains a nocturnal flight call, or, assuming it contains such a call, according to the bird species that produced the call.
 
-## Commands, Jobs
-
-
-
-## Recording
-### Recording
-### Recording Channel
-### Recording File
-## Clip
-## Annotation
-### Annotation Info
-### String Annotation
-### String Annotation Edit
-## Tag
-### Tag Info
-### Tag
-### Tag Edit
-## Station
-## Device Model
-### Device Model
-### Device Model Input
-### Device Model Output
-## Device
-### Device
-### Device Input
-### Device Output
-## Station Devices
-## Device Connections
-## Processor
-## Job
+## Commands and Jobs
