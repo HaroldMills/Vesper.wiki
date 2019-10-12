@@ -1,7 +1,8 @@
 # Vesper Concepts
 
-## Introduction
-Vesper stores the data of an acoustic monitoring project in a *Vesper archive*. An archive includes both audio data and metadata pertaining to them. This page provides an overview the kinds of data stored in a Vesper archive and how they relate to each other. The separate [Vesper Archive Directory Structure](https://github.com/HaroldMills/Vesper/wiki/Vesper-Archive-Directory-Structure) page describes how archives are stored in filesystem directories.
+## Vesper Archives
+
+Vesper stores the data of an acoustic monitoring project in a *Vesper archive*. An archive includes both audio data and metadata pertaining to them. The audio data are stored in WAV audio files and the metadata are stored in a relational database. This page includes an overview the kinds of data stored in a Vesper archive and how they relate to each other. The separate [Vesper Archive Directory Structure](https://github.com/HaroldMills/Vesper/wiki/Vesper-Archive-Directory-Structure) page describes how archives are stored in filesystem directories.
 
 ## Recordings, Clips, and Annotations
 
@@ -23,7 +24,21 @@ An *annotation* is a bit of information associated with a clip. Each annotation 
 
 ## Stations and Devices
 
+A Vesper monitoring *station* is a place where recordings are made. A station has a location (latitude and longitude) and associated recording devices. The devices associated with a station can change over time, for example if one microphone is replace with another, but the station's location cannot change.
+
+A Vesper recording *device* is a piece of recording equipment. At present, Vesper supports *recorder* and *microphone* devices. A recorder is an audio recording device such as an autonomous recording unit (ARU) or a personal computer with an audio input. A microphone is, well, a microphone. Each recording device has a *device model* and a serial number.
+
+A device model has a model name and manufacturer. For example, ARU device models include the [Swift](https://www.birds.cornell.edu/brp/swift/), produced by the [Bioacoustics Research Program](https://www.birds.cornell.edu/brp/) at the [Cornell Lab of Ornithology](https://www.birds.cornell.edu/home/), and the [Song Meter](https://www.wildlifeacoustics.com/products/song-meter-sm4), produced by [Wildlife Acoustics](https://www.wildlifeacoustics.com/). An example of a microphone device model is the [21c](http://oldbird.org/21c.htm) produced by [Old Bird](http://oldbird.org/).
+
+A Vesper archive keeps track of a set of stations and a set of devices, and it keeps track of which devices were in use at each station over time, and how the devices were connected to each other (in particular, which microphones were connected to which recorder inputs). This allows Vesper to keep track of the location at which each recording was made, and which microphone was used to record each recording channel.
+
 ## Processors
+
+A Vesper *processor* is software that performs some operation on either a recording or a clip. Vesper currently supports two types of processor. A *detector* scans through a recording for certain kinds of acoustic events, and creates a clip for each event it finds. For example, Vesper offers several detectors that attempt to find nocturnal flight calls in recordings. An *annotator* inspects a clip and optionally edits its annotations, creating new ones and/or modifying existing ones. For example, a *classifier* is an annotator that attempts to classify a clip, for example according to whether or not it contains a nocturnal flight call, or, assuming it contains such a call, according to the bird species that produced the call.
+
+## Commands, Jobs
+
+
 
 ## Recording
 ### Recording
