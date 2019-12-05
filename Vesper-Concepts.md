@@ -1,8 +1,12 @@
 # Vesper Concepts
 
+Vesper is based on a certain model of acoustic data and how those data can be processed. This page provides an overview of that model, describing the entities of the model and how they relate to each other.
+ 
 ## Vesper Archives
 
-Vesper stores the data of an acoustic monitoring project in a *Vesper archive*. An archive includes both audio data and metadata pertaining to them. The audio data are stored in WAV audio files and the metadata are stored in a relational database. This page includes an overview the kinds of data stored in a Vesper archive and how they relate to each other. The separate [Vesper Archive Directory Structure](https://github.com/HaroldMills/Vesper/wiki/Vesper-Archive-Directory-Structure) page describes how archives are stored in filesystem directories.
+Vesper stores the data of an acoustic monitoring project in an *archive*. An archive includes both audio data and related metadata. The audio data are stored in WAV audio files and the metadata are stored in a relational database. Certain kinds of configuration data, mostly for customizing Vesper's user interface, are stored in YAML files.
+
+By default, Vesper stores all of the data of an archive in a single file system directory, called an *archive directory*, on the server. Each archive is stored in its own directory, completely separate from other archives. Vesper can optionally store the audio data of an archive in one or more directories outside of the archive directory, and those directories can even be stored on one or more separate disks. Archive directories are described in more detail in the separate [Vesper Archive Directory Structure](https://github.com/HaroldMills/Vesper/wiki/Vesper-Archive-Directory-Structure) page.
 
 ## Recordings, Clips, and Annotations
 
@@ -36,4 +40,4 @@ A Vesper archive keeps track of a set of stations and a set of devices, and it k
 
 A Vesper *processor* is software that performs some operation on either a recording or a clip. Vesper currently supports two types of processor. A *detector* scans through a recording for certain kinds of acoustic events, and creates a clip for each event it finds. For example, Vesper offers several detectors that attempt to find nocturnal flight calls in recordings. An *annotator* inspects a clip and optionally edits its annotations, creating new ones and/or modifying existing ones. For example, a *classifier* is an annotator that attempts to classify a clip, for example according to whether or not it contains a nocturnal flight call, or, assuming it contains such a call, according to the bird species that produced the call.
 
-## Commands and Jobs
+## Commands, Jobs, and Logs
