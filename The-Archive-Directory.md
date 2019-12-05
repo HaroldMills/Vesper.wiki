@@ -1,10 +1,10 @@
-# Vesper Archive Directories
+# The Archive Directory
 
 ## Introduction
-Each Vesper archive is stored in its own *archive directory*. An archive directory has a particular structure, with particular files and subdirectories. This page describes the contents and layout of an archive directory.
+Each Vesper archive is stored in its own *archive directory*. The archive directory has a particular structure, with particular files and subdirectories. This page describes the contents and layout of the archive directory.
 
 ## Archive Settings File
-The optional `Archive Settings.yaml` file of an archive directory contains settings describing the format of an archive. All of the settings are optional, and revert to default values if not specified in the file or if the file is absent. See the archive settings file of the Vesper Starter Archive for an example of this file, and for documentation concerning its contents.
+The optional `Archive Settings.yaml` file of the archive directory contains settings describing the format of an archive. All of the settings are optional, and revert to default values if not specified in the file or if the file is absent. See the archive settings file of the Vesper Starter Archive for an example of this file, and for documentation concerning its contents.
 
 ## Recordings Directory
 Some Vesper archives include the audio data of their recordings in *recording audio files*, or *recording files* for short. Other archives do not include the audio data of their recordings, but rather only their metadata. Examples of the latter include older archives for which there never were recording files, only clip files extracted from ephemeral audio streams, and cloud archives from which recording files have been excluded to reduce storage costs.
