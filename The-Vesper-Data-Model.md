@@ -1,4 +1,4 @@
-# Vesper Data Model
+# The Vesper Data Model
 
 Vesper is based on a certain model of acoustic data and how those data are processed. This page provides an overview of that model, describing the entities of the model and how they relate to one another.
  
