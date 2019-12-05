@@ -4,7 +4,7 @@ Welcome to the Vesper wiki!
 
 ### [Vesper Data Model](https://github.com/HaroldMills/NFC/wiki/Vesper-Data-Model)
 
-### [Vesper Archive Directories](https://github.com/HaroldMills/NFC/wiki/Vesper-Archive-Directories)
+### [The Archive Directory](https://github.com/HaroldMills/NFC/wiki/The-Archive-Directory)
 
 ### [Using Vesper](https://github.com/HaroldMills/NFC/wiki/Using-Vesper)
 
