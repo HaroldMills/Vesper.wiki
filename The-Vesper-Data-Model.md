@@ -1,12 +1,12 @@
 # The Vesper Data Model
 
-Vesper is based on a certain model of acoustic data and how those data are processed. This page provides an overview of that model, describing the entities of the model and how they relate to one another.
+Vesper is based on a particular model of acoustic data and how those data are processed. This page provides an overview of that model, describing the entities of the model and how they relate to one another.
  
 ## Vesper Archives
 
-Vesper stores the data of an acoustic monitoring project in an *archive*. An archive includes both audio data and related metadata. The audio data are stored in WAV audio files and the metadata are stored in a relational database. Certain kinds of configuration data, mostly for customizing Vesper's user interface, are stored in YAML files.
+Vesper stores the data of an acoustic monitoring project in an *archive*. An archive includes both audio data and related metadata. The audio data are stored in WAV audio files and the metadata are stored in a relational database. Various kinds of configuration data, mostly for customizing Vesper's user interface, are stored in YAML files.
 
-By default, Vesper stores all of the data of an archive in a single file system directory, called an *archive directory*, on the server. Each archive is stored in its own directory, completely separate from other archives. Vesper can optionally store the audio data of an archive in one or more directories outside of the archive directory, and those directories can even be stored on one or more separate disks. Archive directories are described in more detail in the separate [Vesper Archive Directory Structure](https://github.com/HaroldMills/Vesper/wiki/Vesper-Archive-Directory-Structure) page.
+By default, Vesper stores all of the data of an archive in a single file system directory, called an *archive directory*, on the server. Each archive is stored in its own directory, completely separate from other archives. Vesper can optionally store the audio data of an archive in one or more directories outside of the archive directory, and those directories can even be stored on one or more separate disks. Archive directories are described in more detail in a [separate page](https://github.com/HaroldMills/Vesper/wiki/The-Archive-Directory).
 
 ## Recordings, Clips, and Annotations
 
