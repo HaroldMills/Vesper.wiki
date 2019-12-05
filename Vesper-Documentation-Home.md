@@ -1,4 +1,4 @@
-Welcome to the Vesper wiki!
+Welcome to the Vesper documentation!
 
 ### [Installing Vesper](https://github.com/HaroldMills/NFC/wiki/Installing-Vesper)
 
