@@ -1,12 +1,24 @@
 # The Vesper Data Model
 
-Vesper is based on a particular model of acoustic data and how those data are processed. This page provides an overview of that model, describing the entities of the model and how they relate to one another.
+Vesper is based on a particular model of acoustic data and how those data are processed. This page provides an overview of that model, describing the entities of the model and how they relate to one another. It does not describe the practical matter of how Vesper stores data. That topic is covered in a [separate page](https://github.com/HaroldMills/Vesper/wiki/The-Archive-Directory). We recommend reading that page after this one, since it assumes an understanding of the material described on this page.
  
 ## Vesper Archives
 
-Vesper stores the data of an acoustic monitoring project in an *archive*. An archive includes both audio data and related metadata. The audio data are stored in WAV audio files and the metadata are stored in a relational database. Various kinds of configuration data, mostly for customizing Vesper's user interface, are stored in YAML files.
+Vesper stores the data of an acoustic monitoring project in an *archive*. An archive is a collection of audio data, related metadata, and software configuration settings.
+
+[[[
+
+The audio data are stored in WAV audio files and the metadata are stored in a relational database. Various kinds of configuration data, mostly for customizing Vesper's user interface, are stored in YAML text files.
 
 By default, Vesper stores all of the data of an archive in a single file system directory, called an *archive directory*, on the server. Each archive is stored in its own directory, completely separate from other archives. Vesper can optionally store the audio data of an archive in one or more directories outside of the archive directory, and those directories can even be stored on one or more separate disks. Archive directories are described in more detail in a [separate page](https://github.com/HaroldMills/Vesper/wiki/The-Archive-Directory).
+
+]]]
+
+## The Vesper Server and Client
+
+Vesper is a *client/server* web application, which means that it comprises two parts, a *server* and a *client*. The server runs on one computer to provide access to a Vesper archive stored on that computer to one or more clients. Each client runs in a web browser like Google Chrome, Mozilla Firefox, or Microsoft Edge and provides the user interface that allows users to interact with the archive on the server. A client can run on the same computer as the server, or on a different one.
+
+The client/server application architecture supports a wide variety of usage scenarios. For example, in one scenario a single person might use Vesper by running both the server and the client on their laptop computer to analyze a set of audio recordings. In another scenario, a group of researchers who share a lab might run the server on a workstation in that lab. Any number of the researchers could then run the client on their own computers within the lab, connecting to the server via the lab's local area network. In a third scenario, the server might run in the cloud on a computer provided by by Amazon Web Services or Google Cloud, and a geographically distributed group of citizen scientists and researchers might access it over the internet by running the client on their home and/or work computers.
 
 ## Recordings, Clips, and Annotations
 
