@@ -1,6 +1,6 @@
 # The Vesper Data Model
 
-Vesper is based on a particular model of acoustic data and how those data are processed. This page provides an overview of that model, describing the entities of the model and how they relate to one another. It does not describe the practical matter of how Vesper stores data. That topic is covered in a [separate page](https://github.com/HaroldMills/Vesper/wiki/The-Archive-Directory). We recommend reading that page after this one, since it assumes an understanding of the material described on this page.
+Vesper is based on a specific model of acoustic data and how those data are processed. This page provides an overview of that model, describing the entities of the model and how they relate to one another. It does not describe the practical matter of how Vesper stores data. That topic is covered in a [separate page](https://github.com/HaroldMills/Vesper/wiki/The-Archive-Directory). We recommend reading that page after this one, since it assumes an understanding of the material described in this page.
  
 ## Vesper Archives
 
