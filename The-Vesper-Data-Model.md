@@ -1,3 +1,25 @@
+# Wiki Contents
+
+## Vesper Overview
+
+Vesper is a web application comprising a *server* and a *client*.
+
+Vesper stores data in an *archive*, and allows you to view and process the data. The data include audio data and metadata, a complete history of how archive data were processed, and application configuration settings.
+
+## Audio Data and Metadata
+
+Recordings, clips, annotations, classifications, annotation constraints.
+
+## Data Processing
+
+Vesper supports four basic types of operations on archive data: import, view, process, export. Commands, jobs, job logs.
+
+## Application Configuration
+
+Archive Settings, Preferences, Presets.
+
+## The Archive Directory
+
 # The Vesper Data Model
 
 Vesper is based on a specific model of acoustic data and how those data are processed. This page provides an overview of that model, describing the entities of the model and how they relate to one another. It does not describe the practical matter of how Vesper stores data. That topic is covered in a [separate page](https://github.com/HaroldMills/Vesper/wiki/The-Archive-Directory). We recommend reading that page after this one, since it assumes an understanding of the material described in this page.
