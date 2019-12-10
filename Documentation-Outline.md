@@ -13,7 +13,7 @@ Two parts to this documentation: tutorial and somewhat more detailed documentati
 ## Tutorial
 
 * Getting started
-    * Install Vesper Tutorial Archive
+    * Install Vesper Starter Archive
     * Start server
     * Start client, visit archive
 * Importing data
@@ -25,7 +25,6 @@ Two parts to this documentation: tutorial and somewhat more detailed documentati
     * Classify clips manually
 * Exporting data
     * Export clip audio files
-    * Export clip counts
 
 ## Application Architecture
 
