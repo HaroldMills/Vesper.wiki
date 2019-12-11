@@ -4,7 +4,7 @@ Vesper is based on a specific model of acoustic data and how those data are proc
 
 ## Vesper Archives
 
-Vesper stores the data of an acoustic monitoring project in an *archive*. An archive is a collection of audio data, related metadata, and software configuration settings.
+Vesper stores the data of an acoustic monitoring project in an *archive*. An archive is a collection of audio data, related metadata, and application configuration settings.
 
 [[[
 
