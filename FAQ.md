@@ -1,0 +1,3 @@
+**Q: I'm creating a new archive, and when I visit its home URL (typically 127.0.0.1:8000) I get a 404 response with the message "Archive contains no station_mic objects.". How do I get past this?**
+
+**A:** The problem is probably that your archive is empty. If that's the case, visit 127.0.0.1:8000/import-archive-data, import metadata for your station(s), devices, etc. from a YAML file (often called something like "Archive Data.yaml"), and then try visiting the home URL again. Vesper 0.4.8 will provide a more helpful response when this problem arises. A tutorial that walks new users through the process of initializing an archive is also on the way.
