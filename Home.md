@@ -1,8 +1,6 @@
-Welcome to the Vesper documentation!
+The Vesper documentation has a [new location](https://vesper.readthedocs.org).
 
-### [FAQ](https://github.com/HaroldMills/NFC/wiki/FAQ)
-
-### [Installing Vesper](https://github.com/HaroldMills/NFC/wiki/Installing-Vesper)
+This page contains some material that still might be useful, but eventually all of the documentation will move to the new location.
 
 ### [The Vesper Data Model](https://github.com/HaroldMills/NFC/wiki/The-Vesper-Data-Model)
 
