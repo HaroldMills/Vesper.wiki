@@ -1,4 +1,4 @@
-The [Vesper documentation](https://vesper.readthedocs.org) is now hosted on [Read the Docs](https://www.readthedocs.org).
+The [Vesper documentation](https://vesper.readthedocs.org) is now hosted by [Read the Docs](https://www.readthedocs.org).
 
 This pages linked to below are out of date, but they include some material that is not yet covered on the new site. As the new site grows, the links below will disappear.
 
